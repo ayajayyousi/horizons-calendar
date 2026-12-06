@@ -1,0 +1,1002 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Horizons Academy//Scholarship Map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Horizons: East & Southeast Asia
+X-WR-CALDESC:Application and scholarship deadlines for East & Southeast Asi
+ a\, 2027 entry.
+BEGIN:VEVENT
+UID:845172e5a21c7208@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[EA] Brunei Government Scholarship opens (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not yet announced. 
+ Last cycle: 15 Dec 2025 - 15 Feb 2026\nScholarship: Brunei Darussalam Gove
+ rnment Scholarship (BDGS) (EA-010)\, Brunei. Funding: Full.\n\nhttps://www
+ .mfa.gov.bn/Pages/online-bdgs.aspx\n\nSource: Calendar extras sheet
+URL:https://www.mfa.gov.bn/Pages/online-bdgs.aspx
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1124bbeb6926a4f1@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[EA] NUS: application window opens (international qualifications)
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): IB/international qualifications: 16 Dec 2026 - 17 Feb 2027\nScholar
+ ship: NUS International Undergraduate Scholarship (EA-006)\, Singapore. Fu
+ nding: Near-full.\n\nhttps://www.nus.edu.sg/oam\n\nSource: Calendar extras
+  sheet
+URL:https://www.nus.edu.sg/oam
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EA-028@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[EA] TMU Global Futures Scholarship
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Results by 28 Dec 2026\nFunding: Partial. Scholarship info confiden
+ ce: Verified.\nEast & Southeast Asia · Japan · Tokyo Metropolitan Univer
+ sity\nApplication route: Tick intent on admission form\nEligibility: Exam 
+ excellence or priority-region nationality (Palestine not checked)\nKey dat
+ e = first action date (early round or scholarship deadline).\n\nhttps://ww
+ w.ic.tmu.ac.jp\n\nSource: Scholarship master list (EA-028)
+URL:https://www.ic.tmu.ac.jp
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TMU Global Futures Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:280df7041785d10a@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[EA] NYU Shanghai: Early Decision II application
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · NYU Shan
+ ghai\nApplies to: All first-year applicants\nED I 1 Nov\, ED II 1 Jan\, RD
+  5 Jan (11:59 pm ET). CSS Profile: 10 Jan (ED II)\, 1 Feb (RD).\nChecked o
+ n the university's site: 06 Dec 2026\n\nhttps://shanghai.nyu.edu/page/how-
+ apply\n\nSource: University deadlines sheet
+URL:https://shanghai.nyu.edu/page/how-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYU Shanghai: Early Decision II application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2d5d4a40a6a032e@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[EA] DKU: Regular Decision application
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): ED 2 Nov 2026\; RD 4 Jan 2027\; CSS 15 Nov (ED)\, 1 Feb (RD)\nSchol
+ arship: DKU Global Leaders Full Scholarship (+ need-based aid) (EA-031)\, 
+ China. Funding: Full.\n\nhttps://admissions.dukekunshan.edu.cn\n\nSource: 
+ Calendar extras sheet
+URL:https://admissions.dukekunshan.edu.cn
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DKU: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:EA-005@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[EA] KAIST Scholarship (international undergraduates) (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Fall 2027 not verified\; last
+  Regular track closed early Jan 2026\nFunding: Near-full. Scholarship info
+  confidence: Unconfirmed.\nEast & Southeast Asia · South Korea · KAIST (
+ Daejeon)\nApplication route: Direct\; Early track (Spring/Fall) or Regular
+  (Fall only)\nEligibility: All non-Korean nationals\nKey date = first acti
+ on date (early round or scholarship deadline).\n\nhttps://admission.kaist.
+ ac.kr\n\nSource: Scholarship master list (EA-005)
+URL:https://admission.kaist.ac.kr
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KAIST Scholarship (international undergraduates) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:071e93341a49f96b@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[EA] NYU Shanghai: Regular Decision application
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · NYU Shan
+ ghai\nApplies to: All first-year applicants\nCSS Profile for RD due 1 Feb.
+ \nChecked on the university's site: 06 Dec 2026\n\nhttps://shanghai.nyu.ed
+ u/page/how-apply\n\nSource: University deadlines sheet
+URL:https://shanghai.nyu.edu/page/how-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYU Shanghai: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d47a21bbb91b06a@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[EA] Shanghai Jiao Tong University: Chinese-taught programs: Round 
+ 1 closes
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Shanghai
+  Jiao Tong University\nApplies to: International students\, Chinese-taught
+  undergraduate\nRound 1: 18 Nov 2026 - 5 Jan 2027\; Round 2 to 28 Feb\; Ro
+ und 3 to 31 Mar 2027 (Beijing time).\nChecked on the university's site: 06
+  Dec 2026\n\nhttps://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs
+ /387\n\nSource: University deadlines sheet
+URL:https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Jiao Tong University: Chinese-taught programs: Round 1
+  closes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:12744e6e4daa9d8c@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[EA] EdUHK: Main round deadline (international qualifications) (exp
+ ected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nHong Kong · EdUHK\nApplies to: Internation
+ al applicants\nEdUHK lists these dates as provisional. Early round closed 
+ 16 Nov 2026\; late round 7 May 2027.\nChecked on the university's site: 06
+  Dec 2026\n\nhttps://www.apply.eduhk.hk/ug/nonlocal_dates\n\nSource: Unive
+ rsity deadlines sheet
+URL:https://www.apply.eduhk.hk/ug/nonlocal_dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EdUHK: Main round deadline (international qualifications) in 7 
+ days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b522a6dcb55557fd@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[EA] Hong Kong: CUHK – International Students Admissions – appl
+ ication deadline
+DESCRIPTION:Date: Official (published for this cycle).\nRelated in the scho
+ larship map: EA-018 HKUST University Admissions Scholarship\; EA-019 HKUST
+  Future Leaders Award\; EA-020 CUHK Admission Scholarships\; EA-021 CUHK S
+ chool Nomination Scheme.\n\nDeadline details: Regular round deadline 7 Jan
+  2027\; later applications only if places remain. Application fee HK$500. 
+ (Advance offer round last year: 13 Nov 2025.)\nApplications open: Fall 202
+ 6\nRoute / portal: CUHK online application\nNotes: Only one application pe
+ r entry year – multiple applications are disqualified.\nFunding: Entranc
+ e scholarships\nClasses begin: Sep 2027\n\nScholarships: CUHK\, PolyU\, HK
+ UST entrance scholarships:\nWindow: CUHK regular round closes 7 Jan 2027 (
+ advance round last year closed 13 Nov 2025). PolyU/HKUST dates: check each
+  site.\nOpens: Fall 2026\nCoverage: Varies\nHow to apply: Usually assessed
+  with the admission application.\n\nhttps://admission.cuhk.edu.hk\n\nSourc
+ e: Application timeline workbook (updated 25 Nov 2026)
+URL:https://admission.cuhk.edu.hk
+CATEGORIES:Applications\,Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hong Kong: CUHK – International Students Admissions – appli
+ cation deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:13888c8e678026ef@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:[EA] Nagoya G30: round 2 opens (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Last cycle: round 1
+  ~4 Nov - 3 Dec 2025\; round 2 9-29 Jan 2026\nScholarship: Nagoya G30 fee 
+ waiver + Honors Scholarship (EA-027)\, Japan. Funding: Partial.\n\nhttps:/
+ /admissions.g30.nagoya-u.ac.jp\n\nSource: Calendar extras sheet
+URL:https://admissions.g30.nagoya-u.ac.jp
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9975b3ae570696f@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EA] City University of Hong Kong: Regular application deadline (in
+ ternational)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · City
+  University of Hong Kong\nApplies to: International applicants\nEarly dead
+ line was 15 Nov 2026. Rolling processing\; some programmes accept later ap
+ plications. Up to two programme choices.\nChecked on the university's site
+ : 06 Dec 2026\n\nhttps://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.
+ pdf\n\nSource: University deadlines sheet
+URL:https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:City University of Hong Kong: Regular application deadline (int
+ ernational) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:EA-011@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:[EA] Chinese Government Scholarship (Type A) via MOHE (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not yet announced. 
+ Last cycle: docs due 25 Jan 2026 (graduate only)\nFunding: Full. Scholarsh
+ ip info confidence: Likely.\nEast & Southeast Asia · China · CSC via Pal
+ estinian MOHE & Palestinian Embassy Beijing\nApplication route: MOHE nomin
+ ation (Agency no. 3741)\nEligibility: Palestinian nationality\; passport v
+ alid >=1 yr\nKey date = first action date (early round or scholarship dead
+ line).\n\nhttps://www.mohe.pna.ps\n\nSource: Scholarship master list (EA-0
+ 11)
+URL:https://www.mohe.pna.ps
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese Government Scholarship (Type A) via MOHE in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7cbd89533a167196@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[EA] Nagoya G30 fee waiver: round 2 deadline (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Last cycle: round 1
+  ~4 Nov - 3 Dec 2025\; round 2 9-29 Jan 2026\nScholarship: Nagoya G30 fee 
+ waiver + Honors Scholarship (EA-027)\, Japan. Funding: Partial.\n\nhttps:/
+ /admissions.g30.nagoya-u.ac.jp\n\nSource: Calendar extras sheet
+URL:https://admissions.g30.nagoya-u.ac.jp
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nagoya G30 fee waiver: round 2 deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eda2681d3c352982@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[EA] DKU: CSS Profile for Regular Decision
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): ED 2 Nov 2026\; RD 4 Jan 2027\; CSS 15 Nov (ED)\, 1 Feb (RD)\nSchol
+ arship: DKU Global Leaders Full Scholarship (+ need-based aid) (EA-031)\, 
+ China. Funding: Full.\n\nhttps://admissions.dukekunshan.edu.cn\n\nSource: 
+ Calendar extras sheet
+URL:https://admissions.dukekunshan.edu.cn
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DKU: CSS Profile for Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:58cd86ea04b0c798@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[EA] HKBU: Main round closes (non-local\, non-Mainland)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · HKBU
+ \nApplies to: Non-local applicants (not Mainland)\nMain round 17 Nov 2026 
+ - 1 Feb 2027\, 11:59 pm HKT. Extended round 2 Feb - 31 May 2027.\nChecked 
+ on the university's site: 06 Dec 2026\n\nhttps://iss.hkbu.edu.hk/amsappl_n
+ j/eventcalendar.jsf\n\nSource: University deadlines sheet
+URL:https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HKBU: Main round closes (non-local\, non-Mainland) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e7b9242dae90c75@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[EA] NCHU scholarships: fall intake opens (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Fall intake: 1 Feb - 31 Mar\n
+ Scholarship: NCHU scholarships (EA-030)\, Taiwan. Funding: Partial.\n\nhtt
+ ps://impacs.nchu.edu.tw\n\nSource: Calendar extras sheet
+URL:https://impacs.nchu.edu.tw
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9bf9cfe8a001d429@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[EA] NYU Shanghai: CSS Profile for Regular Decision
+DESCRIPTION:Date: Official (published for this cycle).\n\nFinancial aid: CS
+ S Profile due 10 Nov (ED I)\, 10 Jan (ED II)\, 1 Feb (RD). The RD applicat
+ ion itself is due 5 Jan.\nScholarship: NYU Shanghai institutional aid (EA-
+ 032)\, China. Funding: Varies / unclear.\n\nhttps://shanghai.nyu.edu/under
+ graduate-admissions/cost-and-financial-aid/how-to-apply-for-financial-aid\
+ n\nSource: Calendar extras sheet
+URL:https://shanghai.nyu.edu/undergraduate-admissions/cost-and-financial-ai
+ d/how-to-apply-for-financial-aid
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYU Shanghai: CSS Profile for Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4eb20f32d5195083@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:[EA] PolyU: Main round deadline (international/other qualifications
+ )
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · Poly
+ U\nApplies to: Non-JUPAS\, international qualifications\nEarly round close
+ d 17 Nov 2026. Application fee HK$600.\nChecked on the university's site: 
+ 06 Dec 2026\n\nhttps://www.polyu.edu.hk/saso/docdrive/Public/AdmissionLeaf
+ lets/infosheet_non_jupas_2027.pdf\n\nSource: University deadlines sheet
+URL:https://www.polyu.edu.hk/saso/docdrive/Public/AdmissionLeaflets/infoshe
+ et_non_jupas_2027.pdf
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PolyU: Main round deadline (international/other qualifications)
+  in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:EA-010@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[EA] Brunei Darussalam Government Scholarship (BDGS) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not yet announced. 
+ Last cycle: 15 Dec 2025 - 15 Feb 2026\nFunding: Full. Scholarship info con
+ fidence: Likely.\nEast & Southeast Asia · Brunei · Brunei MFA\; UBD\, UN
+ ISSA\, UTB\, KUPU SB\, Politeknik Brunei\nApplication route: Direct online
+  form (+ UBD/UTB portal)\nEligibility: No nationality list (Palestine is O
+ IC member). Airfare from country of origin or domicile - works for Gulf-ba
+ sed\nKey date = first action date (early round or scholarship deadline).\n
+ \nhttps://www.mfa.gov.bn/Pages/online-bdgs.aspx\n\nSource: Scholarship mas
+ ter list (EA-010)
+URL:https://www.mfa.gov.bn/Pages/online-bdgs.aspx
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brunei Darussalam Government Scholarship (BDGS) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:EA-006@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:[EA] NUS International Undergraduate Scholarship
+DESCRIPTION:Date: Official (published for this cycle).\nDates differ: the s
+ cholarship master list gives 17 Feb 2027 (EA-006)\; the application timeli
+ ne gives 23 Feb 2027. Confirm which is right.\n\nDeadline (as reported): I
+ B/international qualifications: 16 Dec 2026 - 17 Feb 2027\nFunding: Near-f
+ ull. Scholarship info confidence: Verified.\nEast & Southeast Asia · Sing
+ apore · National University of Singapore\nApplication route: Automatic vi
+ a admission application\; interviews Jan-Jul\nEligibility: Citizens of eve
+ ry country except Singapore\nKey date = first action date (early round or 
+ scholarship deadline).\n\nhttps://www.nus.edu.sg/oam\n\nSource: Scholarshi
+ p master list (EA-006)
+URL:https://www.nus.edu.sg/oam
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NUS International Undergraduate Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a15d2801485de18b@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:[EA] Peking University: Undergraduate application (expected) (verif
+ y)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nChina · Peking University\nApplies to: International
+  students\nPKU has not published its 2027 undergraduate notice on its own 
+ site. A third-party guide lists 18 Dec 2026 - 19 Feb 2027\; last year's of
+ ficial window closed 28 Feb 2026.\nChecked on the university's site: 06 De
+ c 2026\n\nhttps://isd.pku.edu.cn/en/\n\nSource: University deadlines sheet
+URL:https://isd.pku.edu.cn/en/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Peking University: Undergraduate application (expected) in 7 da
+ ys
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8a48c9d760526e@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:[EA] Singapore: NUS (international qualifications) – application 
+ deadline (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\nDates differ: the scholarship master list giv
+ es 17 Feb 2027 (EA-006)\; the application timeline gives 23 Feb 2027. Conf
+ irm which is right.\n\nDeadline details: Last year: 3 Dec 2025 – 23 Feb 
+ 2026\, so expect a similar window for AY2027/28.\nApplications open: Expec
+ ted early Dec 2026\nRoute / portal: NUS online application\nFunding: ASEAN
+ /NUS scholarships – check eligibility\nClasses begin: Aug 2027\n\nhttps:
+ //nus.edu.sg/oam/admissions/international-qualifications-for-foreigners\n\
+ nSource: Application timeline workbook (updated 25 Nov 2026)
+URL:https://nus.edu.sg/oam/admissions/international-qualifications-for-fore
+ igners
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Singapore: NUS (international qualifications) – application d
+ eadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:35f7e8b221e7da63@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:[EA] Fudan University: Round 1 closes
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Fudan Un
+ iversity\nApplies to: International students (guide for Chinese-taught pro
+ grammes)\nRound 1: 1 Dec 2026 - 26 Feb 2027\, all programmes. Round 2 (1-1
+ 5 Apr 2027) for selected programmes only. English-taught programmes (UIPE 
+ etc.) may differ\; their 2027 page was not yet posted.\nChecked on the uni
+ versity's site: 06 Dec 2026\n\nhttps://iso.fudan.edu.cn/\n\nSource: Univer
+ sity deadlines sheet
+URL:https://iso.fudan.edu.cn/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fudan University: Round 1 closes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:344f1e70d4952427@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EA] Lingnan University: Main round deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · Ling
+ nan University\nApplies to: Overseas applicants with international qualifi
+ cations\nEarly round closed 30 Nov 2026\; final round 30 Jun 2027.\nChecke
+ d on the university's site: 06 Dec 2026\n\nhttps://www.ln.edu.hk/admission
+ s/ug/apply-now/overseas-and-mainland-applicants-holding-international-qual
+ ifications\n\nSource: University deadlines sheet
+URL:https://www.ln.edu.hk/admissions/ug/apply-now/overseas-and-mainland-app
+ licants-holding-international-qualifications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lingnan University: Main round deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:28d3149f94a450a0@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EA] Shanghai Jiao Tong University: Chinese-taught programs: Round 
+ 2 closes
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Shanghai
+  Jiao Tong University\nApplies to: International students\, Chinese-taught
+  undergraduate\nRound 3 closes 31 Mar 2027.\nChecked on the university's s
+ ite: 06 Dec 2026\n\nhttps://en.sjtu.edu.cn/study-sjtu/prospective/degree-p
+ rograms/387\n\nSource: University deadlines sheet
+URL:https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Jiao Tong University: Chinese-taught programs: Round 2
+  closes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2e8f172ba8392b39@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EA] Tsinghua University: Round 2 closes (international undergradua
+ te)
+DESCRIPTION:Date: Official (published for this cycle).\nCorrects the applic
+ ation timeline workbook\, which gives 27 Feb 2027.\n\nChina · Tsinghua Un
+ iversity\nApplies to: International undergraduate applicants\nRound 2: 21 
+ Nov 2026\, 8:00 - 28 Feb 2027\, 17:00. Results by early May 2027. Applican
+ ts must be 18 by 1 Sep 2027.\nChecked on the university's site: 06 Dec 202
+ 6\n\nhttps://international.join-tsinghua.edu.cn/Admission1/Schedule.htm\n\
+ nSource: University deadlines sheet
+URL:https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tsinghua University: Round 2 closes (international undergraduat
+ e) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ec7ba2327d738b5b@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EA] Zhejiang University: Main application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Zhejiang
+  University\nApplies to: International students\nSome majors close 31 May 
+ 2027. CSCA report required for undergraduate applicants. Fee RMB 800.\nChe
+ cked on the university's site: 06 Dec 2026\n\nhttps://iczu.zju.edu.cn/admi
+ ssionsen/2026/1110/c95498a3225495/page.htm\n\nSource: University deadlines
+  sheet
+URL:https://iczu.zju.edu.cn/admissionsen/2026/1110/c95498a3225495/page.htm
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zhejiang University: Main application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffd296b3440ca7ff@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:[EA] CUHK-Shenzhen: Regular Round deadline (international)
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · CUHK-She
+ nzhen\nApplies to: International undergraduate applicants\n23:59:59 China 
+ time. Early Bird closed 1 Nov 2026. Rolling admission results from 2027 en
+ try.\nChecked on the university's site: 06 Dec 2026\n\nhttps://intladmissi
+ ons.cuhk.edu.cn/en/page/190\n\nSource: University deadlines sheet
+URL:https://intladmissions.cuhk.edu.cn/en/page/190
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CUHK-Shenzhen: Regular Round deadline (international) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:EA-007@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:[EA] NTU Nanyang Global Scholarship / Nanyang Merit Scholarship (ve
+ rify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Last cycle: 15 Oct 2025 - 19 
+ Mar 2026 (secondary)\nFunding: Near-full. Scholarship info confidence: Ver
+ ified.\nEast & Southeast Asia · Singapore · Nanyang Technological Univer
+ sity\nApplication route: Admission application + separate scholarship form
+  (essay\, teacher appraisal)\nEligibility: All nationalities\nKey date = f
+ irst action date (early round or scholarship deadline).\n\nhttps://www.ntu
+ .edu.sg/admissions\n\nSource: Scholarship master list (EA-007)
+URL:https://www.ntu.edu.sg/admissions
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NTU Nanyang Global Scholarship / Nanyang Merit Scholarship in 7
+  days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:EA-024@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:[EA] SMU Lee Kong Chian Scholars' Programme (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Last cycle: 17 Nov 2025 - 19 
+ Mar 2026 (secondary)\nFunding: Partial. Scholarship info confidence: Likel
+ y.\nEast & Southeast Asia · Singapore · Singapore Management University\
+ nApplication route: Admission application\nEligibility: Listed for interna
+ tional students\nKey date = first action date (early round or scholarship 
+ deadline).\n\nhttps://admissions.smu.edu.sg\n\nSource: Scholarship master 
+ list (EA-024)
+URL:https://admissions.smu.edu.sg
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SMU Lee Kong Chian Scholars' Programme in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:EA-030@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[EA] NCHU scholarships (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Fall intake: 1 Feb - 31 Mar\n
+ Funding: Partial. Scholarship info confidence: Likely.\nEast & Southeast A
+ sia · Taiwan · National Chung Hsing University\nApplication route: Via a
+ dmission system\nEligibility: All international degree applicants\nKey dat
+ e = first action date (early round or scholarship deadline).\n\nhttps://im
+ pacs.nchu.edu.tw\n\nSource: Scholarship master list (EA-030)
+URL:https://impacs.nchu.edu.tw
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NCHU scholarships in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32bb4a9ce2107a5f@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[EA] Shanghai Jiao Tong University: English-taught Engineering Clus
+ ter: Regular application (also Chinese-taught Round 3)
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Shanghai
+  Jiao Tong University\nApplies to: International students\nEarly Action cl
+ osed 1 Nov 2026. Global Institute of Future Technology programmes use the 
+ Common App.\nChecked on the university's site: 06 Dec 2026\n\nhttps://en.s
+ jtu.edu.cn/study-sjtu/prospective/degree-programs/278\n\nSource: Universit
+ y deadlines sheet
+URL:https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Jiao Tong University: English-taught Engineering Clust
+ er: Regular application (also Chinese-taught Round 3) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9ceb1e9b39e92e29@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:[EA] Kyoto iUP: results (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): 2 Nov - 3 Dec 2026 (Oct 2027 
+ entry)\; results 6 Apr 2027\nScholarship: Kyoto iUP (EA-002)\, Japan. Fund
+ ing: Near-full.\n\nhttps://iup.kyoto-u.ac.jp\n\nSource: Calendar extras sh
+ eet
+URL:https://iup.kyoto-u.ac.jp
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:00bfa845ba56712e@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:[EA] Fudan University: Round 2 closes (selected programmes)
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Fudan Un
+ iversity\nApplies to: International students\nRound 2: 1-15 Apr 2027\, onl
+ y for programmes with places left after Round 1.\nChecked on the universit
+ y's site: 06 Dec 2026\n\nhttps://iso.fudan.edu.cn/\n\nSource: University d
+ eadlines sheet
+URL:https://iso.fudan.edu.cn/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fudan University: Round 2 closes (selected programmes) in 7 day
+ s
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2791a80c296cfde9@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:[EA] CUHK-Shenzhen: Late Round deadline (very limited scholarships)
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · CUHK-She
+ nzhen\nApplies to: International undergraduate applicants\nEnglish test re
+ sults and conditional documents due 28 May 2027.\nChecked on the universit
+ y's site: 06 Dec 2026\n\nhttps://intladmissions.cuhk.edu.cn/en/page/190\n\
+ nSource: University deadlines sheet
+URL:https://intladmissions.cuhk.edu.cn/en/page/190
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CUHK-Shenzhen: Late Round deadline (very limited scholarships) 
+ in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cb1a74ecdcd9fcdf@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[EA] XJTLU: Final round for scholarship consideration
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · XJTLU\nA
+ pplies to: International undergraduate applicants\nFive scholarship rounds
+ \, 30 Nov 2026 - 30 Apr 2027\; later applicants are not considered for the
+  scholarship.\nChecked on the university's site: 06 Dec 2026\n\nhttps://ww
+ w.xjtlu.edu.cn/en/admissions/global/fees-and-scholarship\n\nSource: Univer
+ sity deadlines sheet
+URL:https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarship
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:XJTLU: Final round for scholarship consideration in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49b8c0e003f8c4ab@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:[EA] EdUHK: Late round deadline (international qualifications) (exp
+ ected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nHong Kong · EdUHK\nApplies to: Internation
+ al applicants\nProvisional\; subject to programme discretion and places.\n
+ Checked on the university's site: 06 Dec 2026\n\nhttps://www.apply.eduhk.h
+ k/ug/nonlocal_dates\n\nSource: University deadlines sheet
+URL:https://www.apply.eduhk.hk/ug/nonlocal_dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EdUHK: Late round deadline (international qualifications) in 7 
+ days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:be77b2e9ba16759d@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:[EA] PolyU: Extended round deadline (international students only)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · Poly
+ U\nApplies to: International students\nExtended round for international st
+ udents only.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www
+ .polyu.edu.hk/study/ug/admissions/international-other-qualifications/inter
+ national-other-qualifications-key-dates\n\nSource: University deadlines sh
+ eet
+URL:https://www.polyu.edu.hk/study/ug/admissions/international-other-qualif
+ ications/international-other-qualifications-key-dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PolyU: Extended round deadline (international students only) in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2fac008254d1aaf7@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EA] HKBU: Extended round closes (non-local)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · HKBU
+ \nApplies to: Non-local applicants (not Mainland)\nExtended round 2 Feb - 
+ 31 May 2027\, 11:59 pm HKT.\nChecked on the university's site: 06 Dec 2026
+ \n\nhttps://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf\n\nSource: Univer
+ sity deadlines sheet
+URL:https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HKBU: Extended round closes (non-local) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:132876cc6edb2698@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EA] XJTLU: General application deadline (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nChina · XJTLU\nApplies to: International undergradua
+ te applicants\nXJTLU's scholarship page says to contact admissions by 31 M
+ ay 2027\; the how-to-apply page did not yet show 2027 dates.\nChecked on t
+ he university's site: 06 Dec 2026\n\nhttps://www.xjtlu.edu.cn/en/admission
+ s/global/how-to-apply\n\nSource: University deadlines sheet
+URL:https://www.xjtlu.edu.cn/en/admissions/global/how-to-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:XJTLU: General application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d752d460c9010d71@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EA] Zhejiang University: Deadline for certain majors
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Zhejiang
+  University\nApplies to: International students\nApplies to the majors lis
+ ted with 31 May in the 2027 English-taught programme notes.\nChecked on th
+ e university's site: 06 Dec 2026\n\nhttps://iczu.zju.edu.cn/admissionsen/2
+ 026/1110/c95498a3225495/page.htm\n\nSource: University deadlines sheet
+URL:https://iczu.zju.edu.cn/admissionsen/2026/1110/c95498a3225495/page.htm
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zhejiang University: Deadline for certain majors in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:99216819d3cef960@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[EA] HKUST: Application system closes (international qualifications
+ )
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · HKUS
+ T\nApplies to: International qualifications\nPriority round closed 25 Nov 
+ 2026\; rolling round from 26 Nov. Places may fill earlier.\nChecked on the
+  university's site: 06 Dec 2026\n\nhttps://join.hkust.edu.hk/admissions/in
+ ternational-qualifications\n\nSource: University deadlines sheet
+URL:https://join.hkust.edu.hk/admissions/international-qualifications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HKUST: Application system closes (international qualifications)
+  in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:12758a6854755701@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[EA] Lingnan University: Final round deadline (non-local)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · Ling
+ nan University\nApplies to: Overseas applicants with international qualifi
+ cations\nFinal round for non-local applicants.\nChecked on the university'
+ s site: 06 Dec 2026\n\nhttps://www.ln.edu.hk/admissions/ug/apply-now/overs
+ eas-and-mainland-applicants-holding-international-qualifications\n\nSource
+ : University deadlines sheet
+URL:https://www.ln.edu.hk/admissions/ug/apply-now/overseas-and-mainland-app
+ licants-holding-international-qualifications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lingnan University: Final round deadline (non-local) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:EA-013@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:[EA] Albukhary International University Scholarship (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Last cycle: 31 Jul 
+ 2026 (internationals\, Oct intake)\nFunding: Full. Scholarship info confid
+ ence: Likely.\nEast & Southeast Asia · Malaysia · AIU (Alor Setar)\nAppl
+ ication route: Direct\nEligibility: Age 18-22\, single\, household income 
+ < USD 300\nKey date = first action date (early round or scholarship deadli
+ ne).\n\nhttps://aiu.edu.my\n\nSource: Scholarship master list (EA-013)
+URL:https://aiu.edu.my
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Albukhary International University Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b38b8190bd6f68a0@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:[EA] Hong Kong: HKU – International/Non-JUPAS – application dea
+ dline
+DESCRIPTION:Date: Official (published for this cycle).\nRelated in the scho
+ larship map: EA-022 HKU Entrance Scholarships (non-local).\n\nDeadline det
+ ails: Final date 25 Aug 2027 (noon HKT)\, rolling evaluation. Last cycle's
+  first round closed 26 Nov 2025\, so a first round around late Nov 2026 is
+  likely – CHECK NOW if applying for early offers/scholarships.\nApplicat
+ ions open: Opened 23 Sep 2026\nRoute / portal: HKU online application\nNot
+ es: Non-local = needs a student visa. One application route only.\nFunding
+ : Entrance scholarships\nClasses begin: Early Sep 2027\n\nhttps://admissio
+ ns.hku.hk/apply/international-qualifications\n\nSource: Application timeli
+ ne workbook (updated 25 Nov 2026)
+URL:https://admissions.hku.hk/apply/international-qualifications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hong Kong: HKU – International/Non-JUPAS – application dead
+ line in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

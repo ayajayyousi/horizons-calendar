@@ -1,0 +1,447 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Horizons Academy//Scholarship Map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Horizons: Australia & New Zealand
+X-WR-CALDESC:Application and scholarship deadlines for Australia & New Zeal
+ and\, 2027 entry.
+BEGIN:VEVENT
+UID:0994afec958c63ba@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[AU] University of Sydney: Vice-Chancellor's International Scholars
+ hips\, Semester 2 2027: round 1
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustralia · Univ
+ ersity of Sydney\nApplies to: International applicants\nNo separate applic
+ ation: you are considered with your course application. Later rounds 22 Ma
+ r and 3 May 2027 (AU-005).\nChecked on the university's site: 06 Dec 2026\
+ n\nhttps://www.sydney.edu.au/scholarships/e/vice-chancellor-international-
+ scholarships-scheme.html\n\nSource: University deadlines sheet
+URL:https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-
+ scholarships-scheme.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Sydney: Vice-Chancellor's International Scholarsh
+ ips\, Semester 2 2027: round 1 in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8d33d33b6481ae1@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:[AU] University of Sydney: Vice-Chancellor's International Scholars
+ hips\, Semester 2 2027: round 2
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustralia · Univ
+ ersity of Sydney\nApplies to: International applicants\nConsidered with th
+ e course application (AU-005).\nChecked on the university's site: 06 Dec 2
+ 026\n\nhttps://www.sydney.edu.au/scholarships/e/vice-chancellor-internatio
+ nal-scholarships-scheme.html\n\nSource: University deadlines sheet
+URL:https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-
+ scholarships-scheme.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Sydney: Vice-Chancellor's International Scholarsh
+ ips\, Semester 2 2027: round 2 in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8cdfdb1ad01f5ea3@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[AU] University of Technology Sydney (UTS): International applicati
+ on\, Spring 2027 (July) entry
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustralia · Univ
+ ersity of Technology Sydney (UTS)\nApplies to: International applicants ba
+ sed outside Australia\nFrom the 2027 principal dates. Check that the stude
+ nt's certificate (e.g. Tawjihi) is accepted for direct entry\; otherwise a
+  foundation year is needed.\nChecked on the university's site: 06 Dec 2026
+ \n\nhttps://www.uts.edu.au/for-students/current-students/managing-your-cou
+ rse/important-dates/principal-dates/2027-principal-dates\n\nSource: Univer
+ sity deadlines sheet
+URL:https://www.uts.edu.au/for-students/current-students/managing-your-cour
+ se/important-dates/principal-dates/2027-principal-dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Technology Sydney (UTS): International applicatio
+ n\, Spring 2027 (July) entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:16812c0c57c94ec9@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:[AU] University of Sydney: Vice-Chancellor's International Scholars
+ hips\, Semester 2 2027: final round
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustralia · Univ
+ ersity of Sydney\nApplies to: International applicants\nConsidered with th
+ e course application (AU-005).\nChecked on the university's site: 06 Dec 2
+ 026\n\nhttps://www.sydney.edu.au/scholarships/e/vice-chancellor-internatio
+ nal-scholarships-scheme.html\n\nSource: University deadlines sheet
+URL:https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-
+ scholarships-scheme.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Sydney: Vice-Chancellor's International Scholarsh
+ ips\, Semester 2 2027: final round in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c45d079d3e4da8e@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:[AU] Australian National University (ANU): International undergradu
+ ate application\, Semester 2 2027 entry (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nAustralia · Australian National University
+  (ANU)\nApplies to: International applicants\nANU's standing Semester 2 da
+ te (15 May). Programs with extra selection criteria may close earlier. Che
+ ck that the student's certificate (e.g. Tawjihi) is accepted for direct en
+ try\; otherwise a foundation year is needed.\nChecked on the university's 
+ site: 06 Dec 2026\n\nhttps://study.anu.edu.au/apply/international-applicat
+ ions\n\nSource: University deadlines sheet
+URL:https://study.anu.edu.au/apply/international-applications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Australian National University (ANU): International undergradua
+ te application\, Semester 2 2027 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0fe1a377161027e7@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:[AU] University of Sydney: International undergraduate application\
+ , Semester 2 2027 entry
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustralia · Univ
+ ersity of Sydney\nApplies to: International applicants\nSemester 2 starts 
+ 2 Aug 2027. Check that the student's certificate (e.g. Tawjihi) is accepte
+ d for direct entry\; otherwise a foundation year is needed.\nChecked on th
+ e university's site: 06 Dec 2026\n\nhttps://www.sydney.edu.au/study/applyi
+ ng/application-dates.html\n\nSource: University deadlines sheet
+URL:https://www.sydney.edu.au/study/applying/application-dates.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Sydney: International undergraduate application\,
+  Semester 2 2027 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9a137fe812365638@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[AU] University of Melbourne: International undergraduate applicati
+ on\, mid-year (Semester 2) 2027 entry
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustralia · Univ
+ ersity of Melbourne\nApplies to: International applicants\nSemester 1 2027
+  closed 30 Nov 2026. Check that the student's certificate (e.g. Tawjihi) i
+ s accepted for direct entry\; otherwise a foundation year is needed.\nChec
+ ked on the university's site: 06 Dec 2026\n\nhttps://study.unimelb.edu.au/
+ how-to-apply/undergraduate-study/international-applications/entry-requirem
+ ents/important-dates\n\nSource: University deadlines sheet
+URL:https://study.unimelb.edu.au/how-to-apply/undergraduate-study/internati
+ onal-applications/entry-requirements/important-dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Melbourne: International undergraduate applicatio
+ n\, mid-year (Semester 2) 2027 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f2e919ab6b4227d@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[AU] University of Queensland (UQ): International undergraduate app
+ lication\, Semester 2 2027 entry
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustralia · Univ
+ ersity of Queensland (UQ)\nApplies to: International applicants (most prog
+ rams)\nSome programs close earlier (see the program page). Check that the 
+ student's certificate (e.g. Tawjihi) is accepted for direct entry\; otherw
+ ise a foundation year is needed.\nChecked on the university's site: 06 Dec
+  2026\n\nhttps://study.uq.edu.au/admissions/undergraduate/submit-your-appl
+ ication\n\nSource: University deadlines sheet
+URL:https://study.uq.edu.au/admissions/undergraduate/submit-your-applicatio
+ n
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Queensland (UQ): International undergraduate appl
+ ication\, Semester 2 2027 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:242d16bb068a82c3@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:[AU] University of Western Australia (UWA): International applicati
+ on\, Semester 2 2027 entry
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustralia · Univ
+ ersity of Western Australia (UWA)\nApplies to: Applicants from 'all other 
+ countries' (incl. Palestine)\nApplicants from listed countries (India\, Pa
+ kistan\, Nigeria\, Vietnam\, Philippines...) close 17 May. Some courses cl
+ ose earlier. Check that the student's certificate (e.g. Tawjihi) is accept
+ ed for direct entry\; otherwise a foundation year is needed.\nChecked on t
+ he university's site: 06 Dec 2026\n\nhttps://www.uwa.edu.au/study/how-to-a
+ pply/international-applicants\n\nSource: University deadlines sheet
+URL:https://www.uwa.edu.au/study/how-to-apply/international-applicants
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Western Australia (UWA): International applicatio
+ n\, Semester 2 2027 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c40c7f313a2f9c26@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:[AU] UNSW Scientia: Term 3 round (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): 30 Oct 2026 (Term 1
+  2027)\; Term 3 round last closed 18 Jun 2026\nScholarship: UNSW Internati
+ onal Scientia Coursework Scholarship (AU-002)\, Australia. Funding: Full t
+ uition only.\n\nhttps://www.scholarships.unsw.edu.au/scholarships/id/1988\
+ n\nSource: Calendar extras sheet
+URL:https://www.scholarships.unsw.edu.au/scholarships/id/1988
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UNSW Scientia: Term 3 round in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1b8ae601483b2ae5@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:[AU] UNSW Sydney: On-time application\, first intake of 2028 (verif
+ y)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nAustralia · UNSW Sydney\nApplies to: International a
+ pplicants\nA UNSW programme page says on-time Term 1 applications close en
+ d of September\; late applications pay a fee. UNSW moves to a new flex-sem
+ ester calendar in 2028\, so confirm. Commerce and Engineering can fill ear
+ lier.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.unsw.e
+ du.au/study/international-students/admissions-info\n\nSource: University d
+ eadlines sheet
+URL:https://www.unsw.edu.au/study/international-students/admissions-info
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UNSW Sydney: On-time application\, first intake of 2028 in 7 da
+ ys
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7dacec6de7f457b0@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:[AU] University of Melbourne: International undergraduate applicati
+ on\, Semester 1 2028 entry (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nAustralia · University of Melbourne\nAppli
+ es to: International applicants\nSame date as the Semester 1 2027 round (3
+ 0 Nov 2026). Melbourne International Undergraduate Scholarship is automati
+ c (AU-006).\nChecked on the university's site: 06 Dec 2026\n\nhttps://stud
+ y.unimelb.edu.au/how-to-apply/undergraduate-study/international-applicatio
+ ns/entry-requirements/important-dates\n\nSource: University deadlines shee
+ t
+URL:https://study.unimelb.edu.au/how-to-apply/undergraduate-study/internati
+ onal-applications/entry-requirements/important-dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Melbourne: International undergraduate applicatio
+ n\, Semester 1 2028 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a4838cbe7733f6e5@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:[AU] University of Queensland (UQ): International undergraduate app
+ lication\, Semester 1 2028 entry (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nAustralia · University of Queensland (UQ)\
+ nApplies to: International applicants (most programs)\nUQ's standing Semes
+ ter 1 date (30 Nov of the year before).\nChecked on the university's site:
+  06 Dec 2026\n\nhttps://study.uq.edu.au/admissions/undergraduate/submit-yo
+ ur-application\n\nSource: University deadlines sheet
+URL:https://study.uq.edu.au/admissions/undergraduate/submit-your-applicatio
+ n
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Queensland (UQ): International undergraduate appl
+ ication\, Semester 1 2028 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6f0bb8394a789ff@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:[AU] University of Technology Sydney (UTS): International applicati
+ on\, Autumn 2028 entry (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nAustralia · University of Technology Sydney (UTS)\nA
+ pplies to: International applicants based outside Australia\nThe 2027 prin
+ cipal dates list 30 Nov for Autumn session\; the year is implied\, not sta
+ ted. VC's International Scholarship: AU-009.\nChecked on the university's 
+ site: 06 Dec 2026\n\nhttps://www.uts.edu.au/for-students/current-students/
+ managing-your-course/important-dates/principal-dates/2027-principal-dates\
+ n\nSource: University deadlines sheet
+URL:https://www.uts.edu.au/for-students/current-students/managing-your-cour
+ se/important-dates/principal-dates/2027-principal-dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Technology Sydney (UTS): International applicatio
+ n\, Autumn 2028 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:000d76cc0137b183@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:[AU] University of Sydney: International undergraduate application\
+ , Semester 1 2028 entry (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nAustralia · University of Sydney\nApplies 
+ to: International applicants\nStanding rule: 1 Dec of the year before. The
+  international FAQ mentions January\, so apply by 1 Dec to be safe.\nCheck
+ ed on the university's site: 06 Dec 2026\n\nhttps://www.sydney.edu.au/stud
+ y/applying/application-dates.html\n\nSource: University deadlines sheet
+URL:https://www.sydney.edu.au/study/applying/application-dates.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Sydney: International undergraduate application\,
+  Semester 1 2028 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15ed1ddfbf8aaedc@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:[AU] Australian National University (ANU): International undergradu
+ ate application\, Semester 1 2028 entry
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustralia · Aust
+ ralian National University (ANU)\nApplies to: International applicants\nAc
+ cept the offer by 15 Jan if overseas. Tick the scholarships box in the por
+ tal for the Chancellor's International Scholarship (AU-007).\nChecked on t
+ he university's site: 06 Dec 2026\n\nhttps://study.anu.edu.au/apply/intern
+ ational-applications\n\nSource: University deadlines sheet
+URL:https://study.anu.edu.au/apply/international-applications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Australian National University (ANU): International undergradua
+ te application\, Semester 1 2028 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:64e6a268b43da740@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:[AU] University of Western Australia (UWA): International applicati
+ on\, Semester 1 2028 entry (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nAustralia · University of Western Australi
+ a (UWA)\nApplies to: Applicants from 'all other countries'\nPattern: 12 Ja
+ n 2026\, 11 Jan 2027 (second Monday of January).\nChecked on the universit
+ y's site: 06 Dec 2026\n\nhttps://www.uwa.edu.au/study/how-to-apply/interna
+ tional-applicants\n\nSource: University deadlines sheet
+URL:https://www.uwa.edu.au/study/how-to-apply/international-applicants
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Western Australia (UWA): International applicatio
+ n\, Semester 1 2028 entry in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3ce3b5ea7f2273d7@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:[AU] Monash University: Accept offer for Semester 1 2028 (return th
+ e signed ISCA)\; no application closing date (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nAustralia · Monash University\nApplies to:
+  International applicants\nMonash takes applications all year\, but some c
+ ourses fill months ahead\, so apply early. For Semester 1 2027 the accepta
+ nce deadline was 31 Jan 2027. The International Merit Scholarship (AUD 15\
+ ,000 a year) and the International Leadership Scholarship (100% of fees\, 
+ 4 a year\; AU-001) need no application: holders of an unconditional offer 
+ are considered automatically. Tawjihi holders usually go through Monash Un
+ iversity Foundation Year.\nChecked on the university's site: 06 Dec 2026\n
+ \nhttps://www.monash.edu/admissions/apply/international-ug\n\nSource: Univ
+ ersity deadlines sheet
+URL:https://www.monash.edu/admissions/apply/international-ug
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monash University: Accept offer for Semester 1 2028 (return the
+  signed ISCA)\; no application closing date in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

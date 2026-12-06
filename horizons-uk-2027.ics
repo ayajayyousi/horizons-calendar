@@ -1,0 +1,343 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Horizons Academy//Scholarship Map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Horizons: United Kingdom
+X-WR-CALDESC:Application and scholarship deadlines for United Kingdom\, 202
+ 7 entry.
+BEGIN:VEVENT
+UID:ecb087733f972af4@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:[UK] Goldsmiths Palestinian Scholarship opens (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not announced\; las
+ t cycle 9 Jan - 31 Mar 2026 (secondary)\nScholarship: Goldsmiths Palestini
+ an Scholarship (UK-002)\, United Kingdom (England). Funding: Full.\n\nhttp
+ s://www.gold.ac.uk/fees-funding/scholarships/palestinian-scholarship/\n\nS
+ ource: Calendar extras sheet
+URL:https://www.gold.ac.uk/fees-funding/scholarships/palestinian-scholarshi
+ p/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-009@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[UK] Imperial Inspires Scholarship
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): UCAS 13 Jan 2027 (15 Oct 2026 Medicine)\nFunding: Partial. Scholars
+ hip info confidence: Verified.\nUnited Kingdom · United Kingdom (England)
+  · Imperial College London\nApplication route: Via UCAS\; invited to extr
+ a essay from Sep 2026\nEligibility: Overseas fee rate\nKey date = first ac
+ tion date (early round or scholarship deadline).\n\nhttps://www.imperial.a
+ c.uk/study/fees-and-funding/imperial-inspires-scholarships/\n\nSource: Sch
+ olarship master list (UK-009)
+URL:https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-sch
+ olarships/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Imperial Inspires Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3f3697b4bc2a299f@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[UK] United Kingdom: All UK universities (UCAS) – application dea
+ dline
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline details:
+  13 Jan 2027 equal-consideration deadline (18:00 UK time). Oxbridge/Medici
+ ne/Dentistry/Vet deadline 15 Oct 2026 has passed. Last date before Clearin
+ g: 30 Jun 2027.\nApplications open: 12 May 2026 (submit from 1 Sep 2026)\n
+ Route / portal: UCAS\nNotes: Check whether predicted grades are accepted a
+ nd how Tawjihi/IB is recognised.\nFunding: Limited for international stude
+ nts\; check each university\nClasses begin: Sep 2027\n\nhttps://www.ucas.c
+ om\n\nSource: Application timeline workbook (updated 25 Nov 2026)
+URL:https://www.ucas.com
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:United Kingdom: All UK universities (UCAS) – application dead
+ line in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-012@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[UK] The Salam Scholarships (Ulster University)
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Salam application closes Fri 15 Jan 2027\, 23:59 UK time\; results 
+ mid-March 2027\; course application generally June 2027 (TBC)\nFunding: Fu
+ ll. Scholarship info confidence: Verified.\nUnited Kingdom · United Kingd
+ om (Northern Ireland) · Ulster University\nApplication route: Salam appli
+ cation first (separate from the course application)\; then an unconditiona
+ l offer from Ulster by the set deadline and a UK study visa\nEligibility: 
+ Palestinian women currently residing in the Occupied Palestinian Territory
+ \; Gaza residents who fled abroad because of the war also eligible. Financ
+ ial need prioritised. Not eligible if already studied at a university outs
+ ide the West Bank\, Gaza or Israel.\nKey date = first action date (early r
+ ound or scholarship deadline).\n\nhttps://www.ulster.ac.uk/scholarships/th
+ e-salam-scholarships\n\nSource: Scholarship master list (UK-012)
+URL:https://www.ulster.ac.uk/scholarships/the-salam-scholarships
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Salam Scholarships (Ulster University) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-006@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[UK] Reach Oxford Scholarship
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): UCAS 15 Oct 2026\; scholarship 26 Jan 2027\nFunding: Full. Scholars
+ hip info confidence: Verified.\nUnited Kingdom · United Kingdom (England)
+  · University of Oxford\nApplication route: Separate application after of
+ fer\nEligibility: Nationals of OECD aid-list countries: 'West Bank and Gaz
+ a Strip'\, Jordan\, Lebanon\, Egypt (covers Jerusalem residents with Jorda
+ nian passports)\nKey date = first action date (early round or scholarship 
+ deadline).\n\nhttps://www.ox.ac.uk/admissions/undergraduate/fees-and-fundi
+ ng/oxford-bursaries-and-scholarships/reach-oxford\n\nSource: Scholarship m
+ aster list (UK-006)
+URL:https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-b
+ ursaries-and-scholarships/reach-oxford
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reach Oxford Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-011@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:[UK] St Andrews International Undergraduate Scholarships
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): 27 Jan 2027\nFunding: Partial. Scholarship info confidence: Verifie
+ d.\nUnited Kingdom · United Kingdom (Scotland) · University of St Andrew
+ s\nApplication route: One combined form in My Application portal (2 workin
+ g days after applying)\; no offer needed\nEligibility: Overseas fee status
+ \; fee award needs 2+ of: need\, prior needs-based funding\, disadvantaged
+  area\, disability\, minority group\nKey date = first action date (early r
+ ound or scholarship deadline).\n\nhttps://www.st-andrews.ac.uk/study/schol
+ arships/scholarships-catalogue/undergraduate-scholarships/university-of-st
+ -andrews-international-undergraduate-scholarships/\n\nSource: Scholarship 
+ master list (UK-011)
+URL:https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/
+ undergraduate-scholarships/university-of-st-andrews-international-undergra
+ duate-scholarships/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:St Andrews International Undergraduate Scholarships in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4a22eab949d182b@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:[UK] Manchester Humanitarian Scholarship opens (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not announced\; las
+ t cycle 31 Mar 2026\, 5pm\nScholarship: Manchester Humanitarian Scholarshi
+ p (UK-003)\, United Kingdom (England). Funding: Full.\n\nhttps://www.manch
+ ester.ac.uk/study/international/finance-and-scholarships/funding/humanitar
+ ian-scholarship/\n\nSource: Calendar extras sheet
+URL:https://www.manchester.ac.uk/study/international/finance-and-scholarshi
+ ps/funding/humanitarian-scholarship/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-008@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[UK] Warwick Undergraduate Global Excellence Scholarship (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): UCAS 13 Jan 2027\; 
+ scholarship last cycle 27 Feb 2026\, noon\nFunding: Full tuition only. Sch
+ olarship info confidence: Likely.\nUnited Kingdom · United Kingdom (Engla
+ nd) · University of Warwick\nApplication route: Separate portal after UCA
+ S\nEligibility: Overseas fee status\, self-funded\nKey date = first action
+  date (early round or scholarship deadline).\n\nhttps://warwick.ac.uk/stud
+ y/scholarships-and-bursaries/warwick-global-excellence-scholarship-2026/\n
+ \nSource: Scholarship master list (UK-008)
+URL:https://warwick.ac.uk/study/scholarships-and-bursaries/warwick-global-e
+ xcellence-scholarship-2026/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Warwick Undergraduate Global Excellence Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-002@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[UK] Goldsmiths Palestinian Scholarship (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Not announced\; last cycle 9 
+ Jan - 31 Mar 2026 (secondary)\nFunding: Full. Scholarship info confidence:
+  Likely.\nUnited Kingdom · United Kingdom (England) · Goldsmiths\, Unive
+ rsity of London\nApplication route: Separate application after offer\; pan
+ el scores record + form\nEligibility: Palestinian\; priority to West Bank\
+ , Gaza\, refugee camps\; live in Palestine or hold Palestinian travel docu
+ ments - friendliest for refugee-document holders\nKey date = first action 
+ date (early round or scholarship deadline).\n\nhttps://www.gold.ac.uk/fees
+ -funding/scholarships/palestinian-scholarship/\n\nSource: Scholarship mast
+ er list (UK-002)
+URL:https://www.gold.ac.uk/fees-funding/scholarships/palestinian-scholarshi
+ p/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Goldsmiths Palestinian Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-003@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[UK] Manchester Humanitarian Scholarship (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not announced\; las
+ t cycle 31 Mar 2026\, 5pm\nFunding: Full. Scholarship info confidence: Lik
+ ely.\nUnited Kingdom · United Kingdom (England) · University of Manchest
+ er\nApplication route: Separate online form\; no offer needed\; no intervi
+ ew\nEligibility: At serious risk from conflict\, displaced (abroad or inte
+ rnally) in last 3 yrs\, never studied in UK/EU\, not living in UK/EU\nKey 
+ date = first action date (early round or scholarship deadline).\n\nhttps:/
+ /www.manchester.ac.uk/study/international/finance-and-scholarships/funding
+ /humanitarian-scholarship/\n\nSource: Scholarship master list (UK-003)
+URL:https://www.manchester.ac.uk/study/international/finance-and-scholarshi
+ ps/funding/humanitarian-scholarship/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Manchester Humanitarian Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-007@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:[UK] UCL Global Undergraduate Scholarship (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not announced\; las
+ t cycle 27 Apr 2026\, 5pm\nFunding: Full. Scholarship info confidence: Lik
+ ely.\nUnited Kingdom · United Kingdom (England) · University College Lon
+ don\nApplication route: Separate form in Portico\nEligibility: Any non-UK 
+ country\; overseas fee status\; low household income (~GBP 42\,875 guide)\
+ nKey date = first action date (early round or scholarship deadline).\n\nht
+ tps://www.ucl.ac.uk/scholarships/ucl-global-undergraduate-scholarship\n\nS
+ ource: Scholarship master list (UK-007)
+URL:https://www.ucl.ac.uk/scholarships/ucl-global-undergraduate-scholarship
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UCL Global Undergraduate Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-001@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[UK] Dima Alhaj Scholarship (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not announced\; las
+ t cycle 30 Apr 2026\nFunding: Full. Scholarship info confidence: Verified.
+ \nUnited Kingdom · United Kingdom (Scotland) · University of Glasgow\nAp
+ plication route: Separate application\; programme application must be in p
+ rogress\nEligibility: Palestinian national\, DOMICILED in Palestine\, inte
+ rnational fee status. Gulf/Egypt residents probably excluded now\nKey date
+  = first action date (early round or scholarship deadline).\n\nhttps://www
+ .gla.ac.uk/scholarships/thedimaalhajscholarship/\n\nSource: Scholarship ma
+ ster list (UK-001)
+URL:https://www.gla.ac.uk/scholarships/thedimaalhajscholarship/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dima Alhaj Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:UK-005@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:[UK] Phoenix Space Interstellar Scholarship (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not announced\; las
+ t cycle 15 May 2026\, 5pm UK\nFunding: Full. Scholarship info confidence: 
+ Likely.\nUnited Kingdom · United Kingdom (also US\, NL\, Singapore\, Aust
+ ralia) · Phoenix Space CIO (UK charity)\nApplication route: Apply directl
+ y to charity\nEligibility: Palestinian citizenship only\; no residence rul
+ e (Gulf\, Egypt\, boarding schools qualify)\nKey date = first action date 
+ (early round or scholarship deadline).\n\nhttps://phoenixspace.org/home-2/
+ leaphigher/interstellar/\n\nSource: Scholarship master list (UK-005)
+URL:https://phoenixspace.org/home-2/leaphigher/interstellar/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Phoenix Space Interstellar Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d79bc00b012d2fd0@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[UK] UCAS: last date before Clearing
+DESCRIPTION:Date: Official (published for this cycle).\n\nLast date to appl
+ y through UCAS before Clearing.\n\nhttps://www.ucas.com\n\nSource: Calenda
+ r extras sheet
+URL:https://www.ucas.com
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UCAS: last date before Clearing in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

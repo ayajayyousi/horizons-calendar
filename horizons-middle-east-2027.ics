@@ -1,0 +1,1011 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Horizons Academy//Scholarship Map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Horizons: Middle East & North Africa
+X-WR-CALDESC:Application and scholarship deadlines for Middle East & North 
+ Africa\, 2027 entry.
+BEGIN:VEVENT
+UID:fce7f18755d985f2@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[ME] American University of Beirut (AUB): Fall 2027-28 regular appl
+ ication
+DESCRIPTION:Date: Official (published for this cycle).\n\nLebanon · Americ
+ an University of Beirut (AUB)\nApplies to: All applicants\nWindow opened 1
+  Nov 2026\; the early/merit round closed 31 Oct. Need-based aid and AUB Me
+ rit Scholarship: ME-022.\nChecked on the university's site: 06 Dec 2026\n\
+ nhttps://www.aub.edu.lb/admissions/Pages/Deadlines.aspx\n\nSource: Univers
+ ity deadlines sheet
+URL:https://www.aub.edu.lb/admissions/Pages/Deadlines.aspx
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:American University of Beirut (AUB): Fall 2027-28 regular appli
+ cation in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fbe64cc0d405e170@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[ME] British University in Egypt (BUE): Applications open for Septe
+ mber 2027 (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nEgypt · British University in Egypt (BUE)\
+ nApplies to: All applicants\nLast cycle opened in January. International s
+ tudents must also apply on the Study in Egypt platform in parallel (Minist
+ ry rule). IELTS 6.0 or BUE English test.\nChecked on the university's site
+ : 06 Dec 2026\n\nhttps://www.bue.edu.eg/admission/\n\nSource: University d
+ eadlines sheet
+URL:https://www.bue.edu.eg/admission/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:476cf46ccb0eec85@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[ME] NYUAD: Early Decision II application
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): ED I 1 Nov\, ED II 1 Jan\, RD 5 Jan\; CSS 10 Nov / 10 Jan / 1 Feb\n
+ Scholarship: NYUAD need-based financial aid (ME-001)\, UAE. Funding: Full.
+ \n\nhttps://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-fin
+ ancial-aid.html\n\nSource: Calendar extras sheet
+URL:https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-fina
+ ncial-aid.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYUAD: Early Decision II application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e3798a131241e8e7@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[ME] NYUAD: Regular Decision application
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): ED I 1 Nov\, ED II 1 Jan\, RD 5 Jan\; CSS 10 Nov / 10 Jan / 1 Feb\n
+ Scholarship: NYUAD need-based financial aid (ME-001)\, UAE. Funding: Full.
+ \n\nhttps://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-fin
+ ancial-aid.html\n\nSource: Calendar extras sheet
+URL:https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-fina
+ ncial-aid.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYUAD: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6c44e237d52fbc40@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[ME] American University of Sharjah (AUS): Fall 2027 application: P
+ eriod One
+DESCRIPTION:Date: Official (published for this cycle).\n\nUAE · American U
+ niversity of Sharjah (AUS)\nApplies to: All applicants\nFour application p
+ eriods\; applying early helps with scholarships and housing. AUS scholarsh
+ ip forms are due 1 Apr (see ME-003/004).\nChecked on the university's site
+ : 06 Dec 2026\n\nhttps://www.aus.edu/admissions/bachelors-degrees/your-app
+ lication-timeline-for-fall\n\nSource: University deadlines sheet
+URL:https://www.aus.edu/admissions/bachelors-degrees/your-application-timel
+ ine-for-fall
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:American University of Sharjah (AUS): Fall 2027 application: Pe
+ riod One in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6560012116e2b910@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:[ME] Egypt-Japan University of Science and Technology (E-JUST): Fal
+ l 2027 international application window closes (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nEgypt · Egypt-Japan University of Science and Techno
+ logy (E-JUST)\nApplies to: International applicants\nWindow 8 Nov 2026 - 1
+ 0 Jan 2027\; screening 15 Feb\, online interviews/exams 21-25 Feb\, result
+ s 31 Mar. The table sits on the international postgraduate page\, so confi
+ rm it covers bachelor's.\nChecked on the university's site: 06 Dec 2026\n\
+ nhttps://ejust.edu.eg/international-deadlines\n\nSource: University deadli
+ nes sheet
+URL:https://ejust.edu.eg/international-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Egypt-Japan University of Science and Technology (E-JUST): Fall
+  2027 international application window closes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1cc5341f05363d77@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:[ME] NYUAD: CSS Profile for Early Decision II
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): ED I 1 Nov\, ED II 1 Jan\, RD 5 Jan\; CSS 10 Nov / 10 Jan / 1 Feb\n
+ Scholarship: NYUAD need-based financial aid (ME-001)\, UAE. Funding: Full.
+ \n\nhttps://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-fin
+ ancial-aid.html\n\nSource: Calendar extras sheet
+URL:https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-fina
+ ncial-aid.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYUAD: CSS Profile for Early Decision II in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb7d44c41fc39d5d@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[ME] Carnegie Mellon University in Qatar (CMU-Q): Regular Decision 
+ application
+DESCRIPTION:Date: Official (published for this cycle).\n\nQatar · Carnegie
+  Mellon University in Qatar (CMU-Q)\nApplies to: All applicants\nEarly Dec
+ ision closed 1 Nov 2026\; RD decisions by 1 Apr. QF need-based grant docum
+ ents by 1 Feb (ME-007).\nChecked on the university's site: 06 Dec 2026\n\n
+ https://www.qatar.cmu.edu/admission/early-decision/\n\nSource: University 
+ deadlines sheet
+URL:https://www.qatar.cmu.edu/admission/early-decision/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carnegie Mellon University in Qatar (CMU-Q): Regular Decision a
+ pplication in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f69cbd308143d595@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[ME] GU-Q: Regular Decision application and CSS Profile
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): EA 1 Nov 2026\; RD 15 Jan 2027\; CSS 15 Jan 2027\nScholarship: GU-Q
+  need-based grant (ME-008)\, Qatar. Funding: Full.\n\nhttps://www.qatar.ge
+ orgetown.edu/admissions/\n\nSource: Calendar extras sheet
+URL:https://www.qatar.georgetown.edu/admissions/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GU-Q: Regular Decision application and CSS Profile in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b522f152a4138da6@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[ME] Lebanese American University (LAU): Fall 2027 application: Pha
+ se II
+DESCRIPTION:Date: Official (published for this cycle).\n\nLebanon · Lebane
+ se American University (LAU)\nApplies to: All applicants\nChecked on the u
+ niversity's site: 06 Dec 2026\n\nhttps://www.lau.edu.lb/apply/deadlines.ph
+ p\n\nSource: University deadlines sheet
+URL:https://www.lau.edu.lb/apply/deadlines.php
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lebanese American University (LAU): Fall 2027 application: Phas
+ e II in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7972c8d864b011d0@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[ME] Northwestern University in Qatar (NU-Q): Regular Decision appl
+ ication (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nQatar · Northwestern University in Qatar (NU-Q)\nApp
+ lies to: All applicants\nAdmissions page gives 15 Jan\; the catalogue give
+ s 15 Feb. Use 15 Jan. QF Financial Aid Loan (ME-009).\nChecked on the univ
+ ersity's site: 06 Dec 2026\n\nhttps://www.qatar.northwestern.edu/admission
+ s/undergraduate/application.html\n\nSource: University deadlines sheet
+URL:https://www.qatar.northwestern.edu/admissions/undergraduate/application
+ .html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Northwestern University in Qatar (NU-Q): Regular Decision appli
+ cation in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ab0dc77011f5f367@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[ME] VCUarts Qatar: Art Foundation application + Slideroom portfoli
+ o (Common App)
+DESCRIPTION:Date: Official (published for this cycle).\n\nQatar · VCUarts 
+ Qatar\nApplies to: All applicants\nPriority date was 15 Nov 2026\; regular
+  decisions by 1 Apr. BFA students start in the one-year Art Foundation.\nC
+ hecked on the university's site: 06 Dec 2026\n\nhttps://qatar.vcu.edu/admi
+ ssions/undergraduate-admissions/dates-deadlines/\n\nSource: University dea
+ dlines sheet
+URL:https://qatar.vcu.edu/admissions/undergraduate-admissions/dates-deadlin
+ es/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VCUarts Qatar: Art Foundation application + Slideroom portfolio
+  (Common App) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0ff5dba3b265ed26@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:[ME] Lebanese American University (LAU): Merit scholarship applicat
+ ion
+DESCRIPTION:Date: Official (published for this cycle).\n\nLebanon · Lebane
+ se American University (LAU)\nApplies to: Admitted / applying students\nSe
+ e ME-023.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.la
+ u.edu.lb/apply/deadlines.php\n\nSource: University deadlines sheet
+URL:https://www.lau.edu.lb/apply/deadlines.php
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lebanese American University (LAU): Merit scholarship applicati
+ on in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:512dfc6ecdb19637@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[ME] American University in Cairo (AUC): Fall 2027 early applicatio
+ n
+DESCRIPTION:Date: Official (published for this cycle).\n\nEgypt · American
+  University in Cairo (AUC)\nApplies to: All applicants\nEarly applicants a
+ re considered first for the Excellence Scholarship (ME-017).\nChecked on t
+ he university's site: 06 Dec 2026\n\nhttps://www.aucegypt.edu/admissions/u
+ ndergraduate/deadlines\n\nSource: University deadlines sheet
+URL:https://www.aucegypt.edu/admissions/undergraduate/deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:American University in Cairo (AUC): Fall 2027 early application
+  in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f3179e9c5079ad80@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[ME] Khalifa University: Undergraduate application\, Fall 2027
+DESCRIPTION:Date: Official (published for this cycle).\n\nUAE · Khalifa Un
+ iversity\nApplies to: All applicants incl. international\nWindow opened 2 
+ Nov 2026. International scholarship decided with admission (ME-002).\nChec
+ ked on the university's site: 06 Dec 2026\n\nhttps://www.ku.ac.ae/undergra
+ duate-admissions\n\nSource: University deadlines sheet
+URL:https://www.ku.ac.ae/undergraduate-admissions
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Khalifa University: Undergraduate application\, Fall 2027 in 7 
+ days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:98f8ed6d98906d7a@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[ME] MBZUAI: Regular Decision application (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Secondary Fall 2027: EA 1 Nov
+  2026\, RD 1 Feb 2027\nScholarship: MBZUAI BSc in AI (incl. Tahnoon bin Za
+ yed Scholarship) (ME-006)\, UAE. Funding: Full tuition only.\n\nhttps://mb
+ zuai.ac.ae\n\nSource: Calendar extras sheet
+URL:https://mbzuai.ac.ae
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MBZUAI: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d80a93ee34e24452@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[ME] NYUAD: CSS Profile for Regular Decision
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): ED I 1 Nov\, ED II 1 Jan\, RD 5 Jan\; CSS 10 Nov / 10 Jan / 1 Feb\n
+ Scholarship: NYUAD need-based financial aid (ME-001)\, UAE. Funding: Full.
+ \n\nhttps://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-fin
+ ancial-aid.html\n\nSource: Calendar extras sheet
+URL:https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-fina
+ ncial-aid.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYUAD: CSS Profile for Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-007@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[ME] QF need-based grant at CMU-Q
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): RD grant priority 1 Feb\; ED grant 20 Nov\nFunding: Full. Scholarsh
+ ip info confidence: Verified.\nMiddle East & North Africa · Qatar · Carn
+ egie Mellon Qatar / Qatar Foundation\nApplication route: Direct: Common Ap
+ p + fas.qf.org.qa\nEligibility: All nationalities. Applicants OUTSIDE Qata
+ r get NO aid in ED - WB/Gaza apply RD\; Qatar residents can apply ED\nKey 
+ date = first action date (early round or scholarship deadline).\n\nhttps:/
+ /www.qatar.cmu.edu/admission/tuition-and-financial-aid/\n\nSource: Scholar
+ ship master list (ME-007)
+URL:https://www.qatar.cmu.edu/admission/tuition-and-financial-aid/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:QF need-based grant at CMU-Q in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:678c9ec6ad82999d@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[ME] Hamad Bin Khalifa University (HBKU): Undergraduate application
+ \, Fall 2027
+DESCRIPTION:Date: Official (published for this cycle).\n\nQatar · Hamad Bi
+ n Khalifa University (HBKU)\nApplies to: All applicants\nWindow 1 Oct 2026
+  - 1 Mar 2027\; no early decision\, decisions mid-late April\; no deferral
+ s.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.hbku.edu.
+ qa/en/undergraduate-admissions\n\nSource: University deadlines sheet
+URL:https://www.hbku.edu.qa/en/undergraduate-admissions
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hamad Bin Khalifa University (HBKU): Undergraduate application\
+ , Fall 2027 in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6c1bb3db8084ec67@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:[ME] American University of Sharjah (AUS): Fall 2027 application: P
+ eriod Two
+DESCRIPTION:Date: Official (published for this cycle).\n\nUAE · American U
+ niversity of Sharjah (AUS)\nApplies to: All applicants\nChecked on the uni
+ versity's site: 06 Dec 2026\n\nhttps://www.aus.edu/admissions/bachelors-de
+ grees/your-application-timeline-for-fall\n\nSource: University deadlines s
+ heet
+URL:https://www.aus.edu/admissions/bachelors-degrees/your-application-timel
+ ine-for-fall
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:American University of Sharjah (AUS): Fall 2027 application: Pe
+ riod Two in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-004@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:[ME] AUS Chancellor's Scholarship (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\nDates differ: the scholarship master list giv
+ es 19 Mar 2027 (ME-004)\; the application timeline gives 01 Apr 2027. Conf
+ irm which is right.\n\nDeadline (as reported): Last cycle 19 Mar 2026\nFun
+ ding: Near-full. Scholarship info confidence: Likely.\nMiddle East & North
+  Africa · UAE · American University of Sharjah\nApplication route: Direc
+ t\; admission offer first\nEligibility: ONLY for UAE-schooled applicants (
+ UAE-resident Palestinians)\nKey date = first action date (early round or s
+ cholarship deadline).\n\nhttps://www.aus.edu/admissions/financial-grants-a
+ nd-scholarships\n\nSource: Scholarship master list (ME-004)
+URL:https://www.aus.edu/admissions/financial-grants-and-scholarships
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AUS Chancellor's Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-003@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:[ME] AUS President's Scholarship (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\nDates differ: the scholarship master list giv
+ es 19 Mar 2027 (ME-003)\; the application timeline gives 01 Apr 2027. Conf
+ irm which is right.\n\nDeadline (as reported): Not announced\; last cycle 
+ 19 Mar 2026\nFunding: Full. Scholarship info confidence: Likely.\nMiddle E
+ ast & North Africa · UAE · American University of Sharjah\nApplication r
+ oute: Direct\; admission offer first\nEligibility: ONLY for applicants who
+  finished school OUTSIDE the UAE (WB/Gaza\, Qatar\, KSA\, Egypt). 20 place
+ s\nKey date = first action date (early round or scholarship deadline).\n\n
+ https://www.aus.edu/admissions/financial-grants-and-scholarships\n\nSource
+ : Scholarship master list (ME-003)
+URL:https://www.aus.edu/admissions/financial-grants-and-scholarships
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AUS President's Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-010@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:[ME] Qatar University International Students Scholarship (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Not announced\; last cycle cl
+ osed 25 Mar 2026 (secondary)\nFunding: Full. Scholarship info confidence: 
+ Unconfirmed.\nMiddle East & North Africa · Qatar · Qatar University\nApp
+ lication route: Direct\; embassy nomination possible\nEligibility: Externa
+ l track (outside Qatar) + internal track (Qatar residents)\nKey date = fir
+ st action date (early round or scholarship deadline).\n\nhttps://www.qu.ed
+ u.qa/en-us/students/admission/scholarships/Pages/types.aspx\n\nSource: Sch
+ olarship master list (ME-010)
+URL:https://www.qu.edu.qa/en-us/students/admission/scholarships/Pages/types
+ .aspx
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qatar University International Students Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea9619e964f54b6c@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[ME] UAE: American University of Sharjah – scholarships – deadl
+ ine (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\nDates differ: the scholarship master list giv
+ es 19 Mar 2027 (ME-003)\; the application timeline gives 01 Apr 2027. Conf
+ irm which is right.\nDates differ: the scholarship master list gives 19 Ma
+ r 2027 (ME-004)\; the application timeline gives 01 Apr 2027. Confirm whic
+ h is right.\n\nDeadline details: President's/Chancellor's scholarship dead
+ line 1 Apr 2027\, 4:00 pm (third-party sources – confirm on AUS site). A
+ dmission rounds have their own\, earlier dates.\nApplications open: Schola
+ rship form opens Dec 2026\nRoute / portal: AUS portal\nNotes: Indicate sch
+ olarship interest in the admission application.\nFunding: Partial to full 
+ tuition\nClasses begin: Aug/Sep 2027\n\nScholarships: American University 
+ of Sharjah – President's / Chancellor's scholarships:\nWindow: Deadline 
+ 1 Apr 2027 at 4:00 pm (third-party sources)\; form opens Dec 2026. Admissi
+ on rounds have earlier dates.\nOpens: Dec 2026\nCoverage: Partial to full 
+ tuition\nHow to apply: Indicate scholarship interest in the admission appl
+ ication\, then submit the scholarship form.\n\nhttps://www.aus.edu\n\nSour
+ ce: Application timeline workbook (updated 25 Nov 2026)
+URL:https://www.aus.edu
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UAE: American University of Sharjah – scholarships – deadli
+ ne in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdf7b849c0edd577@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:[ME] American University in Dubai (AUD): Fall application (priority
+  for scholarships) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nUAE · American University in Dubai (AUD)\n
+ Applies to: All applicants\nFrom the AUD catalogue pattern\; AUD admits on
+  a rolling basis after this. MBR Scholarship form due 7 Jul (ME-029).\nChe
+ cked on the university's site: 06 Dec 2026\n\nhttps://www.aud.edu/admissio
+ ns/undergraduate/undergraduate-admissions/\n\nSource: University deadlines
+  sheet
+URL:https://www.aud.edu/admissions/undergraduate/undergraduate-admissions/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:American University in Dubai (AUD): Fall application (priority 
+ for scholarships) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c6aef11f5a38aaa@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[ME] Lebanese American University (LAU): Financial aid application
+DESCRIPTION:Date: Official (published for this cycle).\n\nLebanon · Lebane
+ se American University (LAU)\nApplies to: Admitted / applying students\nSe
+ e ME-023.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.la
+ u.edu.lb/apply/deadlines.php\n\nSource: University deadlines sheet
+URL:https://www.lau.edu.lb/apply/deadlines.php
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lebanese American University (LAU): Financial aid application i
+ n 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea3d6e9f5a6ac769@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:[ME] Islamic University of Madinah: applications open (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not announced\; las
+ t cycle opened 2 May 2025\nScholarship: Islamic University of Madinah Exte
+ rnal Scholarship (ME-013)\, Saudi Arabia. Funding: Full.\n\nhttps://iu.edu
+ .sa\n\nSource: Calendar extras sheet
+URL:https://iu.edu.sa
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb86533ca2c3aa69@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:[ME] American University of Sharjah (AUS): Fall 2027 application: P
+ eriod Three
+DESCRIPTION:Date: Official (published for this cycle).\n\nUAE · American U
+ niversity of Sharjah (AUS)\nApplies to: All applicants\nStudents needing a
+  UAE visa should not wait for the later periods.\nChecked on the universit
+ y's site: 06 Dec 2026\n\nhttps://www.aus.edu/admissions/bachelors-degrees/
+ your-application-timeline-for-fall\n\nSource: University deadlines sheet
+URL:https://www.aus.edu/admissions/bachelors-degrees/your-application-timel
+ ine-for-fall
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:American University of Sharjah (AUS): Fall 2027 application: Pe
+ riod Three in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4bd73a5d2d81a1bf@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[ME] Alfaisal University: Undergraduate application (international)
+  (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nSaudi Arabia · Alfaisal University\nApplies to: Inte
+ rnational applicants\nInternational office gives 31 May\; the admissions F
+ AQ gives a 1 Mar - 26 Jul window. Use the earlier date.\nChecked on the un
+ iversity's site: 06 Dec 2026\n\nhttps://admissions.alfaisal.edu/en/deadlin
+ es\n\nSource: University deadlines sheet
+URL:https://admissions.alfaisal.edu/en/deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alfaisal University: Undergraduate application (international) 
+ in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-017@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[ME] AUC Excellence Scholarship (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): 1 Jun 2026 (secondary)\nFundi
+ ng: Partial. Scholarship info confidence: Unconfirmed.\nMiddle East & Nort
+ h Africa · Egypt · American University in Cairo\nApplication route: Via 
+ AUC application\nEligibility: International\nKey date = first action date 
+ (early round or scholarship deadline).\n\nhttps://www.aucegypt.edu/admissi
+ ons/scholarships\n\nSource: Scholarship master list (ME-017)
+URL:https://www.aucegypt.edu/admissions/scholarships
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AUC Excellence Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-016@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[ME] AUC Palestinian donor-funded scholarships (Jabsheh\, Abughazal
+ eh\, Nadia Abdo\, Brow-Seay) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not announced\; las
+ t Jabsheh deadline 1 Jun 2025\nFunding: Full tuition only. Scholarship inf
+ o confidence: Likely.\nMiddle East & North Africa · Egypt · American Uni
+ versity in Cairo\nApplication route: Tick 'interested in scholarships' on 
+ AUC application (else can't apply later)\nEligibility: Palestinian citizen
+ ship (Jabsheh also Jordanians)\nKey date = first action date (early round 
+ or scholarship deadline).\n\nhttps://www.aucegypt.edu/admissions/scholarsh
+ ips/donor-funded\n\nSource: Scholarship master list (ME-016)
+URL:https://www.aucegypt.edu/admissions/scholarships/donor-funded
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AUC Palestinian donor-funded scholarships (Jabsheh\, Abughazale
+ h\, Nadia Abdo\, Brow-Seay) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31a11cea1f8cee53@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[ME] American University in Cairo (AUC): Fall 2027 regular applicat
+ ion
+DESCRIPTION:Date: Official (published for this cycle).\n\nEgypt · American
+  University in Cairo (AUC)\nApplies to: All applicants\nSame date as the A
+ UC scholarships in the Master list (ME-016/017).\nChecked on the universit
+ y's site: 06 Dec 2026\n\nhttps://www.aucegypt.edu/admissions/undergraduate
+ /deadlines\n\nSource: University deadlines sheet
+URL:https://www.aucegypt.edu/admissions/undergraduate/deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:American University in Cairo (AUC): Fall 2027 regular applicati
+ on in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cbfbf8d4a1c95e92@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[ME] American University of Kuwait (AUK): Fall application (interna
+ tional students) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nKuwait · American University of Kuwait (AU
+ K)\nApplies to: International applicants needing a visa\nLast cycle's inte
+ rnational deadline\; residency processing takes time.\nChecked on the univ
+ ersity's site: 06 Dec 2026\n\nhttps://www.auk.edu.kw/admissions-aid/intern
+ ational-students\n\nSource: University deadlines sheet
+URL:https://www.auk.edu.kw/admissions-aid/international-students
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:American University of Kuwait (AUK): Fall application (internat
+ ional students) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-011@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:[ME] Study in Saudi External Scholarship (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Not announced\; last bachelor
+ 's cycle closed 14 Jun 2025 (secondary)\nFunding: Full. Scholarship info c
+ onfidence: Likely.\nMiddle East & North Africa · Saudi Arabia · Ministry
+  of Education (public universities)\nApplication route: Direct on portal o
+ r via Saudi embassies\nEligibility: External track for non-residents\; hom
+ e-government approval may be needed\nKey date = first action date (early r
+ ound or scholarship deadline).\n\nhttps://studyinsaudi.moe.gov.sa\n\nSourc
+ e: Scholarship master list (ME-011)
+URL:https://studyinsaudi.moe.gov.sa
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study in Saudi External Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f1cb753238f5796@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:[ME] Study in Egypt portal (Egyptian universities): Undergraduate a
+ pplications for 2027/28 open (typical) (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nEgypt · Study in Egypt portal (Egyptian universities
+ )\nApplies to: International applicants to public\, national and private u
+ niversities\nAll international applicants go through admission.study-in-eg
+ ypt.gov.eg (public universities\, Nile University\, BUE\, GUC and others)\
+ , usually from mid-June after school results. The Ministry then issues a n
+ omination letter.\nChecked on the university's site: 06 Dec 2026\n\nhttps:
+ //admission.study-in-egypt.gov.eg\n\nSource: University deadlines sheet
+URL:https://admission.study-in-egypt.gov.eg
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea3e0def51019e6a@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:[ME] American University of Sharjah (AUS): Fall 2027 application: l
+ ate period
+DESCRIPTION:Date: Official (published for this cycle).\n\nUAE · American U
+ niversity of Sharjah (AUS)\nApplies to: All applicants (space permitting)\
+ nChecked on the university's site: 06 Dec 2026\n\nhttps://www.aus.edu/admi
+ ssions/bachelors-degrees/your-application-timeline-for-fall\n\nSource: Uni
+ versity deadlines sheet
+URL:https://www.aus.edu/admissions/bachelors-degrees/your-application-timel
+ ine-for-fall
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:American University of Sharjah (AUS): Fall 2027 application: la
+ te period in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-005@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:[ME] AUS Merit Scholarship + Financial Grant (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Fall 2026 grant deadline 25 J
+ un 2026\nFunding: Partial. Scholarship info confidence: Likely.\nMiddle Ea
+ st & North Africa · UAE · American University of Sharjah\nApplication ro
+ ute: Direct\, after admission\nEligibility: All nationalities\nKey date = 
+ first action date (early round or scholarship deadline).\n\nhttps://www.au
+ s.edu/admissions/financial-grants-and-scholarships\n\nSource: Scholarship 
+ master list (ME-005)
+URL:https://www.aus.edu/admissions/financial-grants-and-scholarships
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AUS Merit Scholarship + Financial Grant in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-029@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:[ME] AUD H.H. Sheikh Mohammed Bin Rashid Scholarship (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Not announced\; las
+ t portal deadline 7 Jul 2025\nFunding: Full tuition only. Scholarship info
+  confidence: Likely.\nMiddle East & North Africa · UAE (Dubai) · America
+ n University in Dubai\nApplication route: AUD ID via admission\, then scho
+ larship portal\; Fall only\nEligibility: All nationalities\nKey date = fir
+ st action date (early round or scholarship deadline).\n\nhttps://www.aud.e
+ du/admissions/scholarships/undergraduate-scholarships/\n\nSource: Scholars
+ hip master list (ME-029)
+URL:https://www.aud.edu/admissions/scholarships/undergraduate-scholarships/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AUD H.H. Sheikh Mohammed Bin Rashid Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7501fae000445407@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:[ME] German University in Cairo (GUC): Admission test\, scholarship
+  and financial aid deadline (American diploma and other international cert
+ ificates) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nEgypt · German University in Cairo (GUC)\n
+ Applies to: Holders of non-Egyptian certificates\nLast cycle 27 Jul 2026. 
+ IGCSE/GCSE scholarship deadline was 1 Sep. One online form\, then an Engli
+ sh and reasoning test.\nChecked on the university's site: 06 Dec 2026\n\nh
+ ttps://www.guc.edu.eg/en/admission/undergraduate/dates_deadlines.aspx\n\nS
+ ource: University deadlines sheet
+URL:https://www.guc.edu.eg/en/admission/undergraduate/dates_deadlines.aspx
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:German University in Cairo (GUC): Admission test\, scholarship 
+ and financial aid deadline (American diploma and other international certi
+ ficates) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-018@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:[ME] Al Qasimia University Scholarship (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Applications Apr-Jul (seconda
+ ry)\nFunding: Full. Scholarship info confidence: Verified.\nMiddle East & 
+ North Africa · UAE (Sharjah) · Al Qasimia University\nApplication route:
+  Direct online\nEligibility: ONLY international students admitted from OUT
+ SIDE UAE (suits WB/Gaza\; UAE residents ineligible)\nKey date = first acti
+ on date (early round or scholarship deadline).\n\nhttps://www.alqasimia.ac
+ .ae/en/AdmissionRegistration/Bachelor/Pages/TuitionScholarships.aspx\n\nSo
+ urce: Scholarship master list (ME-018)
+URL:https://www.alqasimia.ac.ae/en/AdmissionRegistration/Bachelor/Pages/Tui
+ tionScholarships.aspx
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Al Qasimia University Scholarship in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME-034@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:[ME] UAEU Chancellor's Scholarship for Elite Students
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Fall intake May-Jul\nFunding: Full tuition only. Scholarship info c
+ onfidence: Verified.\nMiddle East & North Africa · UAE (Al Ain) · United
+  Arab Emirates University (federal)\nApplication route: Online admission s
+ ystem\nEligibility: International students inside or outside UAE\nKey date
+  = first action date (early round or scholarship deadline).\n\nhttps://www
+ .uaeu.ac.ae/en/admission/undergraduate-scholarships.shtml\n\nSource: Schol
+ arship master list (ME-034)
+URL:https://www.uaeu.ac.ae/en/admission/undergraduate-scholarships.shtml
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UAEU Chancellor's Scholarship for Elite Students in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b02472404f441c8b@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:[ME] Oman Cultural & Scientific Cooperation: residents' window clos
+ es (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nLast cycle 2-20 Aug 2026 (residents). Uncon
+ firmed for Palestine.\nScholarship: Oman Cultural & Scientific Cooperation
+  Programme (ME-020)\, Oman. Funding: Varies / unclear.\n\nhttps://www.heac
+ .gov.om\n\nSource: Calendar extras sheet
+URL:https://www.heac.gov.om
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oman Cultural & Scientific Cooperation: residents' window close
+ s in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:925a7e230100bf81@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:[ME] Sorbonne University Abu Dhabi: Last undergraduate intake for S
+ eptember (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nUAE · Sorbonne University Abu Dhabi\nAppli
+ es to: All applicants\nLast cycle's final intake closed 21 Aug 2026\; earl
+ ier intakes give more time for the visa. Some programmes are French-taught
+ .\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.sorbonne.a
+ e/education/apply-now/undergraduate\n\nSource: University deadlines sheet
+URL:https://www.sorbonne.ae/education/apply-now/undergraduate
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sorbonne University Abu Dhabi: Last undergraduate intake for Se
+ ptember in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1d02f32507f2b5ae@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:[ME] Arab Academy for Science\, Technology and Maritime Transport (
+ AASTMT): Fall application deadline (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nEgypt · Arab Academy for Science\, Technology and Ma
+ ritime Transport (AASTMT)\nApplies to: All applicants\nFrom one college pa
+ ge (15 Sep fall\, 15 Feb spring)\; the main admissions page says admission
+  is open all year. Apply well before for the visa.\nChecked on the univers
+ ity's site: 06 Dec 2026\n\nhttps://aast.edu/en/landing-page/admission.html
+ \n\nSource: University deadlines sheet
+URL:https://aast.edu/en/landing-page/admission.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arab Academy for Science\, Technology and Maritime Transport (A
+ ASTMT): Fall application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

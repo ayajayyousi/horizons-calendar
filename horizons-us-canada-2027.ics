@@ -1,0 +1,1236 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Horizons Academy//Scholarship Map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Horizons: US & Canada
+X-WR-CALDESC:Application and scholarship deadlines for US & Canada\, 2027 e
+ ntry.
+BEGIN:VEVENT
+UID:US-049@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[US] Undergraduate Scholars Entrance Scholarships (USES) (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Aggregator lists Dec 15\, 202
+ 6 (confirm)\; last cycle refs due Jan 31\nFunding: Near-full. Scholarship 
+ info confidence: Likely.\nUS & Canada · Canada · Simon Fraser University
+ \nApplication route: Direct\; one application covers all USES awards\nElig
+ ibility: Open to domestic and international applicants\nKey date = first a
+ ction date (early round or scholarship deadline).\n\nhttps://www.sfu.ca/st
+ udents/admission/fees-scholarships/uses.html\n\nSource: Scholarship master
+  list (US-049)
+URL:https://www.sfu.ca/students/admission/fees-scholarships/uses.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Undergraduate Scholars Entrance Scholarships (USES) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff7b93be6bf19816@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[US] Amherst need-based aid: Regular Decision application (expected
+ )
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): ED ~Nov 1 / RD ~Jan
+  1 (last cycle)\nScholarship: Amherst need-based aid (US-005)\, United Sta
+ tes. Funding: Full.\n\nhttps://www.amherst.edu\n\nSource: Calendar extras 
+ sheet
+URL:https://www.amherst.edu
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amherst need-based aid: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f3e469d0d6db1fd9@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[US] Harvard need-based aid: Regular Decision application (expected
+ )
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): REA ~Nov 1 / RD ~Ja
+ n 1 (last cycle\, confirm)\nScholarship: Harvard need-based aid (US-001)\,
+  United States. Funding: Full.\n\nhttps://college.harvard.edu/alternate-ap
+ plication-financial-aid\n\nSource: Calendar extras sheet
+URL:https://college.harvard.edu/alternate-application-financial-aid
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Harvard need-based aid: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b04be58d73adfdc5@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[US] Notre Dame: Regular Decision application
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): REA app Nov 1\, 2026 + CSS Nov 15\, 2026\; RD app Jan 1\, 2027 + CS
+ S Jan 15\, 2027 (current cycle)\nScholarship: Notre Dame need-based aid (U
+ S-009)\, United States. Funding: Full.\n\nhttps://financialaid.nd.edu/appl
+ y-or-renew/international-students/\n\nSource: Calendar extras sheet
+URL:https://financialaid.nd.edu/apply-or-renew/international-students/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Notre Dame: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c55003591bb206db@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[US] Princeton need-based aid: Regular Decision application (expect
+ ed)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): SCEA ~Nov 1 / RD ~J
+ an 1 (last cycle)\nScholarship: Princeton need-based aid (US-003)\, United
+  States. Funding: Full.\n\nhttps://admission.princeton.edu/apply/internati
+ onal-students\n\nSource: Calendar extras sheet
+URL:https://admission.princeton.edu/apply/international-students
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Princeton need-based aid: Regular Decision application in 7 day
+ s
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e4894058e448d27e@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:[US] Dartmouth: Regular Decision application (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): ED Nov 1 / RD ~Jan 2\; aid ED
+  Nov 1\, RD Feb 1 (secondary)\nScholarship: Dartmouth need-based aid (US-0
+ 06)\, United States. Funding: Full.\n\nhttps://admissions.dartmouth.edu\n\
+ nSource: Calendar extras sheet
+URL:https://admissions.dartmouth.edu
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dartmouth: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd8dea5338051d48@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:[US] Yale need-based aid: Regular Decision application (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): SCEA ~Nov 1 / RD ~J
+ an 2 (last cycle)\nScholarship: Yale need-based aid (US-002)\, United Stat
+ es. Funding: Full.\n\nhttps://admissions.yale.edu/financial-aid-internatio
+ nal-applicants\n\nSource: Calendar extras sheet
+URL:https://admissions.yale.edu/financial-aid-international-applicants
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yale need-based aid: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:61713a47fae924a6@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:[US] Middlebury: ED II and Regular Decision
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): ED I Nov 1\; ED II and RD Jan 3\nScholarship: Middlebury need-based
+  aid (US-034)\, United States. Funding: Full.\n\nhttps://www.middlebury.ed
+ u/student-financial-services/affording-middlebury\n\nSource: Calendar extr
+ as sheet
+URL:https://www.middlebury.edu/student-financial-services/affording-middleb
+ ury
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Middlebury: ED II and Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5b091194572d444@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[US] Caltech: Regular Decision application
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): REA Nov 1 / RD Jan 5\; CSS Feb 1\nScholarship: Caltech need-based a
+ id (US-025)\, United States. Funding: Full.\n\nhttps://www.admissions.calt
+ ech.edu/apply/first-year-applicants/international-applicants\n\nSource: Ca
+ lendar extras sheet
+URL:https://www.admissions.caltech.edu/apply/first-year-applicants/internat
+ ional-applicants
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Caltech: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cb96fb203a3a276a@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[US] Grinnell financial aid: ED II
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Aid: ED I Nov 15\, ED II Jan 5\, RD Jan 15\nScholarship: Grinnell n
+ eed-based aid (US-036)\, United States. Funding: Full.\n\nhttps://www.grin
+ nell.edu/finaid\n\nSource: Calendar extras sheet
+URL:https://www.grinnell.edu/finaid
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Grinnell financial aid: ED II in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1e49c7b93772e6f8@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[US] MIT: Regular Action application (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Admission EA ~Nov 1
+  / RA ~Jan 5 (last cycle)\; aid EA Nov 30 / RA Feb 15\nScholarship: MIT ne
+ ed-based aid (US-004)\, United States. Funding: Full.\n\nhttps://sfs.mit.e
+ du/undergraduate-students/apply-for-aid/deadlines-requirements\n\nSource: 
+ Calendar extras sheet
+URL:https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requ
+ irements
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MIT: Regular Action application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:356ba0cbb3d58c5e@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[US] Rice financial aid: ED II (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): CSS (6609): ED Nov 
+ 15 last cycle\; ED II Jan 5\; RD Feb 1\nScholarship: Rice need-based aid (
+ US-026)\, United States. Funding: Full.\n\nhttps://ga.rice.edu/undergradua
+ te-students/student-services-organizations/financial-aid/\n\nSource: Calen
+ dar extras sheet
+URL:https://ga.rice.edu/undergraduate-students/student-services-organizatio
+ ns/financial-aid/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rice financial aid: ED II in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e633feaf02f9d15@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[US] Stanford need-based aid: Regular Decision application (expecte
+ d)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): REA ~Nov 1 / RD ~Ja
+ n 5 (last cycle\, confirm)\nScholarship: Stanford need-based aid (US-016)\
+ , United States. Funding: Full.\n\nhttps://admission.stanford.edu/apply/in
+ ternational/\n\nSource: Calendar extras sheet
+URL:https://admission.stanford.edu/apply/international/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stanford need-based aid: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2fa3068457bfb00a@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[US] UChicago: Regular Decision application
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Aid: EA/ED I Nov 15\, ED II Jan 15\, RD Feb 15. Admission: Nov 1 an
+ d Jan 6\nScholarship: UChicago need-based aid (US-022)\, United States. Fu
+ nding: Varies / unclear.\n\nhttps://collegeadmissions.uchicago.edu/cost-ai
+ d/international-financial-aid\n\nSource: Calendar extras sheet
+URL:https://collegeadmissions.uchicago.edu/cost-aid/international-financial
+ -aid
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UChicago: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc72285bc18033c3@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] Grinnell financial aid: Regular Decision
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Aid: ED I Nov 15\, ED II Jan 5\, RD Jan 15\nScholarship: Grinnell n
+ eed-based aid (US-036)\, United States. Funding: Full.\n\nhttps://www.grin
+ nell.edu/finaid\n\nSource: Calendar extras sheet
+URL:https://www.grinnell.edu/finaid
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Grinnell financial aid: Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea358707605bd4eb@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] Hamilton financial aid: ED II and Regular Decision (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Last cycle aid: ED 
+ I Nov 19\, 2025\; ED II & RD Jan 15\, 2026\nScholarship: Hamilton need-bas
+ ed aid (US-041)\, United States. Funding: Full.\n\nhttps://hamilton.edu/fi
+ naid/international\n\nSource: Calendar extras sheet
+URL:https://hamilton.edu/finaid/international
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hamilton financial aid: ED II and Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba0bfd30efede1e4@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] McGill University: Application deadline (high school outside C
+ anada and the U.S.) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nCanada · McGill University\nApplies to: Ap
+ plicants from high schools outside Canada/US\nDate from McGill's 2026-27 d
+ eadlines (application 15 Jan\; documents 1 Mar). Choose 'High school outsi
+ de Canada and the U.S.' on the application. Confirm the 2027 dates.\nCheck
+ ed on the university's site: 06 Dec 2026\n\nhttps://www.mcgill.ca/undergra
+ duate-admissions/apply/deadlines\n\nSource: University deadlines sheet
+URL:https://www.mcgill.ca/undergraduate-admissions/apply/deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:McGill University: Application deadline (high school outside Ca
+ nada and the U.S.) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5353a3238e402f0f@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] Notre Dame: CSS Profile for Regular Decision
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): REA app Nov 1\, 2026 + CSS Nov 15\, 2026\; RD app Jan 1\, 2027 + CS
+ S Jan 15\, 2027 (current cycle)\nScholarship: Notre Dame need-based aid (U
+ S-009)\, United States. Funding: Full.\n\nhttps://financialaid.nd.edu/appl
+ y-or-renew/international-students/\n\nSource: Calendar extras sheet
+URL:https://financialaid.nd.edu/apply-or-renew/international-students/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Notre Dame: CSS Profile for Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2522dfcc8bbccaec@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] Tufts financial aid: ED II (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Last cycle CSS: ED 
+ I Nov 17\, ED II Jan 15\, RD Feb 2\nScholarship: Tufts need-based aid (US-
+ 030)\, United States. Funding: Full.\n\nhttps://admissions.tufts.edu/tuiti
+ on-and-aid/applying-for-aid/international-student-aid/\n\nSource: Calendar
+  extras sheet
+URL:https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/internati
+ onal-student-aid/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tufts financial aid: ED II in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf1e677901372983@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] UBC (Vancouver and Okanagan): Application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · UBC (Va
+ ncouver and Okanagan)\nApplies to: Most first-year applicants\nApplication
+ s due 15 Jan 2027\, 11:59 pm Pacific. Decisions January to July 2027. Inte
+ rnational Scholars Program documents 31 Jan (see scholarship calendar).\nC
+ hecked on the university's site: 06 Dec 2026\n\nhttps://you.ubc.ca/applyin
+ g-ubc/dates-deadlines/\n\nSource: University deadlines sheet
+URL:https://you.ubc.ca/applying-ubc/dates-deadlines/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UBC (Vancouver and Okanagan): Application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:89b9ce02882685a4@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] UChicago financial aid: ED II
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Aid: EA/ED I Nov 15\, ED II Jan 15\, RD Feb 15. Admission: Nov 1 an
+ d Jan 6\nScholarship: UChicago need-based aid (US-022)\, United States. Fu
+ nding: Varies / unclear.\n\nhttps://collegeadmissions.uchicago.edu/cost-ai
+ d/international-financial-aid\n\nSource: Calendar extras sheet
+URL:https://collegeadmissions.uchicago.edu/cost-aid/international-financial
+ -aid
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UChicago financial aid: ED II in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a117cda6f6b3c04b@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] University of Ottawa: Recommended application date (internatio
+ nal)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Ottawa\nApplies to: International applicants\nuOttawa recommends ap
+ plying before 15 Jan 2027 with documents by 15 Feb. Most programs for inte
+ rnational applicants close in May\; some (e.g. Human Kinetics) close 15 Ja
+ n. Check the program page.\nChecked on the university's site: 06 Dec 2026\
+ n\nhttps://www.uottawa.ca/study/undergraduate-studies/application-deadline
+ s\n\nSource: University deadlines sheet
+URL:https://www.uottawa.ca/study/undergraduate-studies/application-deadline
+ s
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Ottawa: Recommended application date (internation
+ al) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d198de9713d9a95a@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] University of Toronto: Final application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Toronto\nApplies to: All first-year applicants (OUAC or U of T Inte
+ rnational Application)\nEarly consideration was 7 Nov 2026. Applicants out
+ side Canada who have not studied in Canada and apply only to U of T can us
+ e the direct International Application. Engineering online student profile
+  also due 15 Jan.\nChecked on the university's site: 06 Dec 2026\n\nhttps:
+ //future.utoronto.ca/apply/important-application-dates\n\nSource: Universi
+ ty deadlines sheet
+URL:https://future.utoronto.ca/apply/important-application-dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Toronto: Final application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aca936e5bd1ae240@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] University of Waterloo: Engineering application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Waterloo\nApplies to: Engineering applicants\nEngineering required 
+ documents due 1 Feb 2027. Architecture has its own process.\nChecked on th
+ e university's site: 06 Dec 2026\n\nhttps://uwaterloo.ca/future-students/a
+ dmissions/application-deadlines\n\nSource: University deadlines sheet
+URL:https://uwaterloo.ca/future-students/admissions/application-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Waterloo: Engineering application deadline in 7 d
+ ays
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b753906205cebba@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] Washington and Lee: International Grant Supplement (ED II) (ex
+ pected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): International Grant
+  Supplement last cycle: ED I Dec 1\, ED II Jan 15\, RD Feb 15\nScholarship
+ : Washington and Lee need-based aid (US-010)\, United States. Funding: Ful
+ l.\n\nhttps://www.wlu.edu/admissions/financial-aid/types-of-aid/internatio
+ nal-student-aid\n\nSource: Calendar extras sheet
+URL:https://www.wlu.edu/admissions/financial-aid/types-of-aid/international
+ -student-aid
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Washington and Lee: International Grant Supplement (ED II) in 7
+  days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:402c09c34cad7696@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] Western University: Apply for guaranteed consideration (verify
+ )
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nCanada · Western University\nApplies to: All OUAC ap
+ plicants\nWestern's OUAC page (older) recommends applying by 15 Jan for gu
+ aranteed consideration\; later applications considered if space remains.\n
+ Checked on the university's site: 06 Dec 2026\n\nhttps://welcome.uwo.ca/ne
+ xt-steps/apply/apply-on-the-ouac.html\n\nSource: University deadlines shee
+ t
+URL:https://welcome.uwo.ca/next-steps/apply/apply-on-the-ouac.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Western University: Apply for guaranteed consideration in 7 day
+ s
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e6d12834d5060be5@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[US] McGill University: Major Entrance Scholarship application (exp
+ ected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nCanada · McGill University\nApplies to: Ap
+ plicants from high schools outside Canada/US\nFrom McGill's 2026-27 deadli
+ ne sheet: scholarship application and documents due 21 Jan. Confirm for 20
+ 27.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.mcgill.c
+ a/undergraduate-admissions/apply/deadlines\n\nSource: University deadlines
+  sheet
+URL:https://www.mcgill.ca/undergraduate-admissions/apply/deadlines
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:McGill University: Major Entrance Scholarship application in 7 
+ days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-014@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[US] President's International Scholarship of Excellence (PISE) (ex
+ pected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Last cycle: student
+  Jan 26\, 2026\; nominator Feb 4\, 2026\nFunding: Near-full. Scholarship i
+ nfo confidence: Likely.\nUS & Canada · Canada · York University\nApplica
+ tion route: School nomination\; max two per school\nEligibility: Must hold
+  international status and pay international fees\nKey date = first action 
+ date (early round or scholarship deadline).\n\nhttps://futurestudents.york
+ u.ca/presidents-international-scholarship-excellence-application-guides\n\
+ nSource: Scholarship master list (US-014)
+URL:https://futurestudents.yorku.ca/presidents-international-scholarship-ex
+ cellence-application-guides
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:President's International Scholarship of Excellence (PISE) in 7
+  days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0f6035afb7663e31@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:[US] York University: Incoming international student awards
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · York Un
+ iversity\nApplies to: International applicants\nLast date to apply for inc
+ oming international awards\; York recommends completing the admission appl
+ ication by 19 Jan 2027.\nChecked on the university's site: 06 Dec 2026\n\n
+ https://futurestudents.yorku.ca/scholarships-incoming-students\n\nSource: 
+ University deadlines sheet
+URL:https://futurestudents.yorku.ca/scholarships-incoming-students
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:York University: Incoming international student awards in 7 day
+ s
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7bc5346ee85d7a72@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:[US] SFU USES: references due (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Aggregator lists De
+ c 15\, 2026 (confirm)\; last cycle refs due Jan 31\nScholarship: Undergrad
+ uate Scholars Entrance Scholarships (USES) (US-049)\, Canada. Funding: Nea
+ r-full.\n\nhttps://www.sfu.ca/students/admission/fees-scholarships/uses.ht
+ ml\n\nSource: Calendar extras sheet
+URL:https://www.sfu.ca/students/admission/fees-scholarships/uses.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFU USES: references due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:14c1737671591230@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:[US] Simon Fraser University: Application deadline (high school app
+ licants)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Simon F
+ raser University\nApplies to: High school applicants incl. international\n
+ Apply through Education Planner BC\; window 1 Oct 2026 - 31 Jan 2027. Most
+  offers must be accepted by 1 May.\nChecked on the university's site: 06 D
+ ec 2026\n\nhttps://www.sfu.ca/students/admission/apply/dates-deadlines/hig
+ h-school/fall-term.html\n\nSource: University deadlines sheet
+URL:https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school
+ /fall-term.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Simon Fraser University: Application deadline (high school appl
+ icants) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:73159c85d09ef805@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:[US] UBC International Scholars: documents and English results
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Application Nov 15\; documents & English results Jan 31\nScholarshi
+ p: UBC International Scholars (McKellin\, Wehrung\, Impact\, Vantage One) 
+ (US-013)\, Canada. Funding: Full.\n\nhttps://you.ubc.ca/financial-planning
+ /scholarships-awards-international-students/international-scholars/\n\nSou
+ rce: Calendar extras sheet
+URL:https://you.ubc.ca/financial-planning/scholarships-awards-international
+ -students/international-scholars/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UBC International Scholars: documents and English results in 7 
+ days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c41c357c4094f2de@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[US] Caltech: CSS Profile
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): REA Nov 1 / RD Jan 5\; CSS Feb 1\nScholarship: Caltech need-based a
+ id (US-025)\, United States. Funding: Full.\n\nhttps://www.admissions.calt
+ ech.edu/apply/first-year-applicants/international-applicants\n\nSource: Ca
+ lendar extras sheet
+URL:https://www.admissions.caltech.edu/apply/first-year-applicants/internat
+ ional-applicants
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Caltech: CSS Profile in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1cfde50de28a8bdd@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[US] Concordia University: Apply by (international)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Concord
+ ia University\nApplies to: Applicants from outside Canada\nInternational a
+ pplicants asked to apply by 1 Feb for study-permit time\; general fall dea
+ dline 1 Mar\; some programs (e.g. Communication Studies) close strictly 1 
+ Mar.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.concord
+ ia.ca/admissions/undergraduate/apply.html\n\nSource: University deadlines 
+ sheet
+URL:https://www.concordia.ca/admissions/undergraduate/apply.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concordia University: Apply by (international) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3df80c1747fc2b7d@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[US] Dartmouth financial aid: Regular Decision (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): ED Nov 1 / RD ~Jan 2\; aid ED
+  Nov 1\, RD Feb 1 (secondary)\nScholarship: Dartmouth need-based aid (US-0
+ 06)\, United States. Funding: Full.\n\nhttps://admissions.dartmouth.edu\n\
+ nSource: Calendar extras sheet
+URL:https://admissions.dartmouth.edu
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dartmouth financial aid: Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-020@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[US] Duke need-based aid
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): CSS by Feb 1 (RD)\; ED date not retrieved\nFunding: Full. Scholarsh
+ ip info confidence: Verified.\nUS & Canada · United States · Duke Univer
+ sity\nApplication route: Direct\; ED or RD\nEligibility: International aid
+ -seekers reviewed in separate pool\; awards for 4 years\nKey date = first 
+ action date (early round or scholarship deadline).\n\nhttps://admissions.d
+ uke.edu/financial-support/\n\nSource: Scholarship master list (US-020)
+URL:https://admissions.duke.edu/financial-support/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Duke need-based aid in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1cbe5a0d3f96961b@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[US] Northwestern: CSS Profile for Regular Decision (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): CSS: ED Dec 1\, RD Feb 1 (old
+ er page)\nScholarship: Northwestern need-based aid (US-023)\, United State
+ s. Funding: Full.\n\nhttps://admissions.northwestern.edu/tuition-aid/inter
+ national-student-aid/international-aid-application-instructions.html\n\nSo
+ urce: Calendar extras sheet
+URL:https://admissions.northwestern.edu/tuition-aid/international-student-a
+ id/international-aid-application-instructions.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Northwestern: CSS Profile for Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa46668541a85a39@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[US] Rice financial aid: Regular Decision (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): CSS (6609): ED Nov 
+ 15 last cycle\; ED II Jan 5\; RD Feb 1\nScholarship: Rice need-based aid (
+ US-026)\, United States. Funding: Full.\n\nhttps://ga.rice.edu/undergradua
+ te-students/student-services-organizations/financial-aid/\n\nSource: Calen
+ dar extras sheet
+URL:https://ga.rice.edu/undergraduate-students/student-services-organizatio
+ ns/financial-aid/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rice financial aid: Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b23f3f784628a5b@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[US] University of Waterloo: Application deadline (most programs)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Waterloo\nApplies to: All programs except Engineering\nFall 2027 de
+ adline for most programs\; Engineering closes 15 Jan.\nChecked on the univ
+ ersity's site: 06 Dec 2026\n\nhttps://uwaterloo.ca/future-students/admissi
+ ons/application-deadlines\n\nSource: University deadlines sheet
+URL:https://uwaterloo.ca/future-students/admissions/application-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Waterloo: Application deadline (most programs) in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c47dc92973970ed5@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:[US] Brown: CSS Profile for Regular Decision (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline (as reported): Last cycle: CSS Nov 3\, 2025 
+ (ED)\, Feb 2\, 2026 (RD) - from domestic page\, confirm international date
+ s\nScholarship: Brown need-based aid (US-007)\, United States. Funding: Fu
+ ll.\n\nhttps://finaid.brown.edu/basics/financial-need-eligibility/need-bli
+ nd-vs-need-aware/need-blind-first\n\nSource: Calendar extras sheet
+URL:https://finaid.brown.edu/basics/financial-need-eligibility/need-blind-v
+ s-need-aware/need-blind-first
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brown: CSS Profile for Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3ba8fea3857192f0@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:[US] Tufts financial aid: Regular Decision (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Last cycle CSS: ED 
+ I Nov 17\, ED II Jan 15\, RD Feb 2\nScholarship: Tufts need-based aid (US-
+ 030)\, United States. Funding: Full.\n\nhttps://admissions.tufts.edu/tuiti
+ on-and-aid/applying-for-aid/international-student-aid/\n\nSource: Calendar
+  extras sheet
+URL:https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/internati
+ onal-student-aid/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tufts financial aid: Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83ed41a59bd58409@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:[US] York PISE: nominator deadline (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Last cycle: student
+  Jan 26\, 2026\; nominator Feb 4\, 2026\nScholarship: President's Internat
+ ional Scholarship of Excellence (PISE) (US-014)\, Canada. Funding: Near-fu
+ ll.\n\nhttps://futurestudents.yorku.ca/presidents-international-scholarshi
+ p-excellence-application-guides\n\nSource: Calendar extras sheet
+URL:https://futurestudents.yorku.ca/presidents-international-scholarship-ex
+ cellence-application-guides
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:York PISE: nominator deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:96d5945169766786@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[US] Dalhousie University: General Entrance Award / Nursing\, Healt
+ h and Medical Sciences\, Social Work
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Dalhous
+ ie University\nApplies to: All applicants\nGeneral Entrance Award deadline
+  and program deadline for Nursing\, Health Sciences\, Medical Sciences and
+  Social Work. Other programs: 1 Mar (calendar).\nChecked on the university
+ 's site: 06 Dec 2026\n\nhttps://www.dal.ca/admissions/dates-and-deadlines.
+ html\n\nSource: University deadlines sheet
+URL:https://www.dal.ca/admissions/dates-and-deadlines.html
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dalhousie University: General Entrance Award / Nursing\, Health
+  and Medical Sciences\, Social Work in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6eb717d31d9deb3c@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[US] MIT financial aid: Regular Action (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): Admission EA ~Nov 1
+  / RA ~Jan 5 (last cycle)\; aid EA Nov 30 / RA Feb 15\nScholarship: MIT ne
+ ed-based aid (US-004)\, United States. Funding: Full.\n\nhttps://sfs.mit.e
+ du/undergraduate-students/apply-for-aid/deadlines-requirements\n\nSource: 
+ Calendar extras sheet
+URL:https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-requ
+ irements
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MIT financial aid: Regular Action in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3cbff58a1aeb58fe@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[US] Queen's University: Smith Commerce supplementary application
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Queen's
+  University\nApplies to: Commerce applicants\nNo consolidated internationa
+ l deadline found. Residence application and deposit due 1 Jun 2027.\nCheck
+ ed on the university's site: 06 Dec 2026\n\nhttps://smith.queensu.ca/bcom/
+ program-details/admission.php\n\nSource: University deadlines sheet
+URL:https://smith.queensu.ca/bcom/program-details/admission.php
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Queen's University: Smith Commerce supplementary application in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:43444912ead320bb@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[US] UChicago financial aid: Regular Decision
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Aid: EA/ED I Nov 15\, ED II Jan 15\, RD Feb 15. Admission: Nov 1 an
+ d Jan 6\nScholarship: UChicago need-based aid (US-022)\, United States. Fu
+ nding: Varies / unclear.\n\nhttps://collegeadmissions.uchicago.edu/cost-ai
+ d/international-financial-aid\n\nSource: Calendar extras sheet
+URL:https://collegeadmissions.uchicago.edu/cost-aid/international-financial
+ -aid
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UChicago financial aid: Regular Decision in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b352dcd1fa4ddce7@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[US] Washington and Lee: International Grant Supplement (RD) (expec
+ ted)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nDeadline (as reported): International Grant
+  Supplement last cycle: ED I Dec 1\, ED II Jan 15\, RD Feb 15\nScholarship
+ : Washington and Lee need-based aid (US-010)\, United States. Funding: Ful
+ l.\n\nhttps://www.wlu.edu/admissions/financial-aid/types-of-aid/internatio
+ nal-student-aid\n\nSource: Calendar extras sheet
+URL:https://www.wlu.edu/admissions/financial-aid/types-of-aid/international
+ -student-aid
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Washington and Lee: International Grant Supplement (RD) in 7 da
+ ys
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b88f23070a6e984@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:[US] McMaster University: International entrance awards (incl. Awar
+ d of Excellence)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · McMaste
+ r University\nApplies to: International applicants\nScholarship applicatio
+ n due 19 Feb 2027\, 11:59 pm ET\; reference letters 21 Feb. The general OU
+ AC application deadline was not found on McMaster's site.\nChecked on the 
+ university's site: 06 Dec 2026\n\nhttps://future.mcmaster.ca/international
+ awards/\n\nSource: University deadlines sheet
+URL:https://future.mcmaster.ca/internationalawards/
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:McMaster University: International entrance awards (incl. Award
+  of Excellence) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:28fd9032559672b4@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] Carleton University: Application deadline (documents from outs
+ ide Canada/US) (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nCanada · Carleton University\nApplies to: Internatio
+ nal applicants\nThe undergraduate calendar says 1 Mar 2027 for applicants 
+ whose documents originate outside Canada/US\; the admissions timeline says
+  1 Apr 2027. Use the earlier date.\nChecked on the university's site: 06 D
+ ec 2026\n\nhttps://admissions.carleton.ca/deadlines/\n\nSource: University
+  deadlines sheet
+URL:https://admissions.carleton.ca/deadlines/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carleton University: Application deadline (documents from outsi
+ de Canada/US) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a4e5563be593f2da@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] Dalhousie University: Application deadline (most programs)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Dalhous
+ ie University\nApplies to: Applicants from Canada and all other countries\
+ nAcademic calendar deadline\; other programs may be considered later if sp
+ ace remains.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www
+ .dal.ca/admissions/dates-and-deadlines.html\n\nSource: University deadline
+ s sheet
+URL:https://www.dal.ca/admissions/dates-and-deadlines.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dalhousie University: Application deadline (most programs) in 7
+  days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5aa7af9f21fe03fc@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] McGill University: Supporting documents due (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nCanada · McGill University\nApplies to: Ap
+ plicants from high schools outside Canada/US\nFrom McGill's 2026-27 deadli
+ ne sheet. Confirm for 2027.\nChecked on the university's site: 06 Dec 2026
+ \n\nhttps://www.mcgill.ca/undergraduate-admissions/apply/deadlines\n\nSour
+ ce: University deadlines sheet
+URL:https://www.mcgill.ca/undergraduate-admissions/apply/deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:McGill University: Supporting documents due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52d9f87c61539a72@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] University of Alberta: Application deadline (most programs)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Alberta\nApplies to: Most programs\nSome programs have extended dea
+ dlines. Offer acceptance by 1 May for offers made by 1 April.\nChecked on 
+ the university's site: 06 Dec 2026\n\nhttps://www.ualberta.ca/en/admission
+ s/how-to-apply/dates-deadlines/index.html\n\nSource: University deadlines 
+ sheet
+URL:https://www.ualberta.ca/en/admissions/how-to-apply/dates-deadlines/inde
+ x.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Alberta: Application deadline (most programs) in 
+ 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c5224f6b8349edb6@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] University of Calgary: Application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Calgary\nApplies to: All fall 2027 undergraduate applicants\nPortfo
+ lios by 15 Jan 2027 for earlier consideration. Most offers by 1 May.\nChec
+ ked on the university's site: 06 Dec 2026\n\nhttps://www.ucalgary.ca/futur
+ e-students/undergraduate\n\nSource: University deadlines sheet
+URL:https://www.ucalgary.ca/future-students/undergraduate
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Calgary: Application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-047@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:[US] Soka Opportunity Plan & merit awards
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline (as repo
+ rted): Aid application by Mar 2 each year\nFunding: Full tuition only. Sch
+ olarship info confidence: Verified.\nUS & Canada · United States · Soka 
+ University of America\nApplication route: Direct\; automatic consideration
+ \nEligibility: Awards open to international students\nKey date = first act
+ ion date (early round or scholarship deadline).\n\nhttps://www.soka.edu/so
+ ka-opportunity-plan\n\nSource: Scholarship master list (US-047)
+URL:https://www.soka.edu/soka-opportunity-plan
+CATEGORIES:Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soka Opportunity Plan & merit awards in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52b005caecf62f5c@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:[US] York University: Application deadline (international)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · York Un
+ iversity\nApplies to: International students\nSchulich BBA supplementary a
+ pplication 1 Feb 2027\; international Supplementary Information Form 20 Ma
+ r 2027.\nChecked on the university's site: 06 Dec 2026\n\nhttps://futurest
+ udents.yorku.ca/requirements/deadlines\n\nSource: University deadlines she
+ et
+URL:https://futurestudents.yorku.ca/requirements/deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:York University: Application deadline (international) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:317f087baaa6a470@horizons-scholarship-map
+DTSTAMP:20261206T125558Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[US] University of Ottawa: Many programs close for international ap
+ plicants (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nCanada · University of Ottawa\nApplies to: Internati
+ onal applicants (program-specific)\nExample program pages list 1 May 2027 
+ with documents due 15 May. Deadlines vary by program.\nChecked on the univ
+ ersity's site: 06 Dec 2026\n\nhttps://www.uottawa.ca/study/undergraduate-s
+ tudies/application-deadlines\n\nSource: University deadlines sheet
+URL:https://www.uottawa.ca/study/undergraduate-studies/application-deadline
+ s
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Ottawa: Many programs close for international app
+ licants in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
