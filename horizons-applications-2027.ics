@@ -1,0 +1,2803 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Horizons Academy//Scholarship Map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Horizons: application deadlines
+X-WR-CALDESC:University and national application deadlines\, openings and r
+ esults for 2027 entry.
+BEGIN:VEVENT
+UID:be1a038117c3f704@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[EU] France: Public universities (DAP) + Parcoursup – application
+  deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline details:
+  DAP closes 15 Dec 2026\; university answers by 30 Apr 2027\; confirm by 3
+ 1 May. Parcoursup: applications Jan–Mar 2027\, choices finalised Apr\, o
+ ffers from Jun.\nApplications open: DAP opened 1 Oct 2026\; Parcoursup Dec
+  2026\nRoute / portal: Campus France DAP / Parcoursup\nNotes: Check which 
+ Campus France procedure applies to your country of residence and qualifica
+ tion.\nFunding: Scholarships tracked separately\nClasses begin: Sep 2027\n
+ \nhttps://www.campusfrance.org/en/application-higher-education-france\n\nS
+ ource: Application timeline workbook (updated 25 Nov 2026)
+URL:https://www.campusfrance.org/en/application-higher-education-france
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:France: Public universities (DAP) + Parcoursup – application 
+ deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:280df7041785d10a@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[EA] NYU Shanghai: Early Decision II application
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · NYU Shan
+ ghai\nApplies to: All first-year applicants\nED I 1 Nov\, ED II 1 Jan\, RD
+  5 Jan (11:59 pm ET). CSS Profile: 10 Jan (ED II)\, 1 Feb (RD).\nChecked o
+ n the university's site: 06 Dec 2026\n\nhttps://shanghai.nyu.edu/page/how-
+ apply\n\nSource: University deadlines sheet
+URL:https://shanghai.nyu.edu/page/how-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYU Shanghai: Early Decision II application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:071e93341a49f96b@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[EA] NYU Shanghai: Regular Decision application
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · NYU Shan
+ ghai\nApplies to: All first-year applicants\nCSS Profile for RD due 1 Feb.
+ \nChecked on the university's site: 06 Dec 2026\n\nhttps://shanghai.nyu.ed
+ u/page/how-apply\n\nSource: University deadlines sheet
+URL:https://shanghai.nyu.edu/page/how-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYU Shanghai: Regular Decision application in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d47a21bbb91b06a@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[EA] Shanghai Jiao Tong University: Chinese-taught programs: Round 
+ 1 closes
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Shanghai
+  Jiao Tong University\nApplies to: International students\, Chinese-taught
+  undergraduate\nRound 1: 18 Nov 2026 - 5 Jan 2027\; Round 2 to 28 Feb\; Ro
+ und 3 to 31 Mar 2027 (Beijing time).\nChecked on the university's site: 06
+  Dec 2026\n\nhttps://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs
+ /387\n\nSource: University deadlines sheet
+URL:https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Jiao Tong University: Chinese-taught programs: Round 1
+  closes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:12744e6e4daa9d8c@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[EA] EdUHK: Main round deadline (international qualifications) (exp
+ ected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nHong Kong · EdUHK\nApplies to: Internation
+ al applicants\nEdUHK lists these dates as provisional. Early round closed 
+ 16 Nov 2026\; late round 7 May 2027.\nChecked on the university's site: 06
+  Dec 2026\n\nhttps://www.apply.eduhk.hk/ug/nonlocal_dates\n\nSource: Unive
+ rsity deadlines sheet
+URL:https://www.apply.eduhk.hk/ug/nonlocal_dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EdUHK: Main round deadline (international qualifications) in 7 
+ days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b522a6dcb55557fd@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[EA] Hong Kong: CUHK – International Students Admissions – appl
+ ication deadline
+DESCRIPTION:Date: Official (published for this cycle).\nRelated in the scho
+ larship map: EA-018 HKUST University Admissions Scholarship\; EA-019 HKUST
+  Future Leaders Award\; EA-020 CUHK Admission Scholarships\; EA-021 CUHK S
+ chool Nomination Scheme.\n\nDeadline details: Regular round deadline 7 Jan
+  2027\; later applications only if places remain. Application fee HK$500. 
+ (Advance offer round last year: 13 Nov 2025.)\nApplications open: Fall 202
+ 6\nRoute / portal: CUHK online application\nNotes: Only one application pe
+ r entry year – multiple applications are disqualified.\nFunding: Entranc
+ e scholarships\nClasses begin: Sep 2027\n\nScholarships: CUHK\, PolyU\, HK
+ UST entrance scholarships:\nWindow: CUHK regular round closes 7 Jan 2027 (
+ advance round last year closed 13 Nov 2025). PolyU/HKUST dates: check each
+  site.\nOpens: Fall 2026\nCoverage: Varies\nHow to apply: Usually assessed
+  with the admission application.\n\nhttps://admission.cuhk.edu.hk\n\nSourc
+ e: Application timeline workbook (updated 25 Nov 2026)
+URL:https://admission.cuhk.edu.hk
+CATEGORIES:Applications\,Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hong Kong: CUHK – International Students Admissions – appli
+ cation deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75e53d54c5280348@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[EU] Finland: joint application opens
+DESCRIPTION:Date: Official (published for this cycle).\n\nJoint application
+  7-21 Jan 2027\; some universities have separate periods.\n\nhttps://study
+ info.fi\n\nSource: Calendar extras sheet
+URL:https://studyinfo.fi
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f3697b4bc2a299f@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[UK] United Kingdom: All UK universities (UCAS) – application dea
+ dline
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline details:
+  13 Jan 2027 equal-consideration deadline (18:00 UK time). Oxbridge/Medici
+ ne/Dentistry/Vet deadline 15 Oct 2026 has passed. Last date before Clearin
+ g: 30 Jun 2027.\nApplications open: 12 May 2026 (submit from 1 Sep 2026)\n
+ Route / portal: UCAS\nNotes: Check whether predicted grades are accepted a
+ nd how Tawjihi/IB is recognised.\nFunding: Limited for international stude
+ nts\; check each university\nClasses begin: Sep 2027\n\nhttps://www.ucas.c
+ om\n\nSource: Application timeline workbook (updated 25 Nov 2026)
+URL:https://www.ucas.com
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:United Kingdom: All UK universities (UCAS) – application dead
+ line in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b9975b3ae570696f@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EA] City University of Hong Kong: Regular application deadline (in
+ ternational)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · City
+  University of Hong Kong\nApplies to: International applicants\nEarly dead
+ line was 15 Nov 2026. Rolling processing\; some programmes accept later ap
+ plications. Up to two programme choices.\nChecked on the university's site
+ : 06 Dec 2026\n\nhttps://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.
+ pdf\n\nSource: University deadlines sheet
+URL:https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:City University of Hong Kong: Regular application deadline (int
+ ernational) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2cb4999feea5d9b3@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] Erasmus University Rotterdam: Numerus fixus: Economics and Bus
+ iness Economics\, Psychology
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Er
+ asmus University Rotterdam\nApplies to: All applicants\nIBEB admits 500 st
+ udents for 2027-28. EUR 100 fee for non-Dutch diplomas.\nChecked on the un
+ iversity's site: 06 Dec 2026\n\nhttps://www.eur.nl/en/bachelor/internation
+ al-bachelor-economics-and-business-economics/application\n\nSource: Univer
+ sity deadlines sheet
+URL:https://www.eur.nl/en/bachelor/international-bachelor-economics-and-bus
+ iness-economics/application
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erasmus University Rotterdam: Numerus fixus: Economics and Busi
+ ness Economics\, Psychology in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed0bd3a377cc9835@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] KU Leuven: some engineering programmes
+DESCRIPTION:Date: Official (published for this cycle).\n\nSome engineering 
+ programmes close 15 Jan 2027\; other non-EEA deadline 1 Mar 2027.\n\nhttps
+ ://www.studyinflanders.be/practical-information/how-to-apply\n\nSource: Ca
+ lendar extras sheet
+URL:https://www.studyinflanders.be/practical-information/how-to-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KU Leuven: some engineering programmes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3babbb17d9b3161f@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] Leiden University: Numerus fixus / selection programmes
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Le
+ iden University\nApplies to: All applicants to those programmes\nE.g. Poli
+ tical Science: International Relations and Organisations (online assessmen
+ t 18-19 Feb 2027). Apply in Studielink and uSis.\nChecked on the universit
+ y's site: 06 Dec 2026\n\nhttps://www.universiteitleiden.nl/en/education/st
+ udy-programmes/bachelor/political-science/international-relations-and-orga
+ nisations/admission-and-application/application-deadline\n\nSource: Univer
+ sity deadlines sheet
+URL:https://www.universiteitleiden.nl/en/education/study-programmes/bachelo
+ r/political-science/international-relations-and-organisations/admission-an
+ d-application/application-deadline
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leiden University: Numerus fixus / selection programmes in 7 da
+ ys
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:981e040f871e8e71@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] Maastricht University: International Business (and its essay)
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Ma
+ astricht University\nApplies to: All applicants\nEconomics and Business Ec
+ onomics optional essay also 15 Jan.\nChecked on the university's site: 06 
+ Dec 2026\n\nhttps://www.maastrichtuniversity.nl/education/bachelor/program
+ mes/international-business/admission-requirements\n\nSource: University de
+ adlines sheet
+URL:https://www.maastrichtuniversity.nl/education/bachelor/programmes/inter
+ national-business/admission-requirements
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maastricht University: International Business (and its essay) i
+ n 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b33bedd572c87f91@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] Netherlands: All Dutch universities (Studielink) – applicati
+ on deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline details:
+  15 Jan 2027 numerus fixus programmes\; 1 May 2027 general national deadli
+ ne (institutions may set earlier ones).\nApplications open: Oct 2026\nRout
+ e / portal: Studielink\nNotes: Strong English-taught engineering\, busines
+ s and CS.\nFunding: Check each university\nClasses begin: Sep 2027\n\nhttp
+ s://www.studielink.nl\n\nSource: Application timeline workbook (updated 25
+  Nov 2026)
+URL:https://www.studielink.nl
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Netherlands: All Dutch universities (Studielink) – applicatio
+ n deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:29570779873ad024@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] Sweden: All Swedish universities (University Admissions Sweden
+ ) – application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline details:
+  15 Jan 2027 application\; documents and fee by 1 Feb 2027\; results 8 Apr
+  2027.\nApplications open: 16 Oct 2026\nRoute / portal: University Admissi
+ ons Sweden\nFunding: Check Swedish Institute / university schemes\nClasses
+  begin: Aug/Sep 2027\n\nScholarships: University scholarships (e.g. Lund\,
+  KTH\, Uppsala):\nWindow: Most are considered with the main application\; 
+ 15 Jan 2027 is the admission deadline and documents are due 1 Feb 2027. Ch
+ eck whether a separate scholarship form is needed.\nOpens: 16 Oct 2026\nCo
+ verage: Tuition waiver (partial/full)\nHow to apply: Tick the scholarship 
+ option or submit the separate form per university.\n\nhttps://www.universi
+ tyadmissions.se\n\nSource: Application timeline workbook (updated 25 Nov 2
+ 026)
+URL:https://www.universityadmissions.se
+CATEGORIES:Applications\,Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sweden: All Swedish universities (University Admissions Sweden)
+  – application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a31dfc987d793360@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] TU Delft: Numerus fixus programmes (e.g. Computer Science & En
+ gineering\, Aerospace Engineering)
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · TU
+  Delft\nApplies to: All applicants to capped programmes\nApplications open
+  Oct 2026. EUR 100 fee for international diplomas. Foreign-diploma holders
+  take the English track.\nChecked on the university's site: 06 Dec 2026\n\
+ nhttps://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/computer-scienc
+ e-and-engineering/bachelor-of-computer-science-and-engineering/from-applic
+ ation-to-enrollment/application-procedure\n\nSource: University deadlines 
+ sheet
+URL:https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/computer-scie
+ nce-and-engineering/bachelor-of-computer-science-and-engineering/from-appl
+ ication-to-enrollment/application-procedure
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TU Delft: Numerus fixus programmes (e.g. Computer Science & Eng
+ ineering\, Aerospace Engineering) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e2f71cfe676d464@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] TU Eindhoven: Selection programmes (Architecture\, CSE\, Mecha
+ nical Eng.\, Chem. Eng. English track)
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · TU
+  Eindhoven\nApplies to: All applicants\nApplicants with foreign diplomas s
+ ubmit through Studielink and Osiris by 15 Jan.\nChecked on the university'
+ s site: 06 Dec 2026\n\nhttps://www.tue.nl/en/education/bachelor-college/se
+ lection\n\nSource: University deadlines sheet
+URL:https://www.tue.nl/en/education/bachelor-college/selection
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TU Eindhoven: Selection programmes (Architecture\, CSE\, Mechan
+ ical Eng.\, Chem. Eng. English track) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2bd0e79d422f1898@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] University of Amsterdam: Numerus fixus and early-deadline prog
+ rammes
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Un
+ iversity of Amsterdam\nApplies to: All applicants to those programmes\nE.g
+ . Economics and Business Economics\; Business Administration English track
+  (also the date for its scholarship applicants)\; Psychology English track
+  (270 places).\nChecked on the university's site: 06 Dec 2026\n\nhttps://w
+ ww.uva.nl/en/education/open-days/bachelors/bachelors-week/admissions.html\
+ n\nSource: University deadlines sheet
+URL:https://www.uva.nl/en/education/open-days/bachelors/bachelors-week/admi
+ ssions.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Amsterdam: Numerus fixus and early-deadline progr
+ ammes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a529b8d7f8ab4acb@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] University of Groningen: Fixed-quota programmes (e.g. Medicine
+ \, Psychology\, International Business)
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Un
+ iversity of Groningen\nApplies to: All applicants to those programmes\nOth
+ er programmes close 1 May 2027.\nChecked on the university's site: 06 Dec 
+ 2026\n\nhttps://www.rug.nl/education/application-enrolment-tuition-fees/ad
+ mission/application-deadlines/bachelor-application-deadlines\n\nSource: Un
+ iversity deadlines sheet
+URL:https://www.rug.nl/education/application-enrolment-tuition-fees/admissi
+ on/application-deadlines/bachelor-application-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Groningen: Fixed-quota programmes (e.g. Medicine\
+ , Psychology\, International Business) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:718966abf31896b4@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[EU] University of Twente: General deadline (application + document
+ s in Studielink and Osiris) (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nNetherlands · University of Twente\nApplies to: All 
+ applicants (some programmes differ)\nCounsellor page gives 15 Jan\; a broc
+ hure gives 1 May for non-EU\, and non-EEA applicants must be admissible by
+  1 Jun for the visa. Use the earlier date.\nChecked on the university's si
+ te: 06 Dec 2026\n\nhttps://www.utwente.nl/en/schoolcounsellors/\n\nSource:
+  University deadlines sheet
+URL:https://www.utwente.nl/en/schoolcounsellors/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Twente: General deadline (application + documents
+  in Studielink and Osiris) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba0bfd30efede1e4@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] McGill University: Application deadline (high school outside C
+ anada and the U.S.) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nCanada · McGill University\nApplies to: Ap
+ plicants from high schools outside Canada/US\nDate from McGill's 2026-27 d
+ eadlines (application 15 Jan\; documents 1 Mar). Choose 'High school outsi
+ de Canada and the U.S.' on the application. Confirm the 2027 dates.\nCheck
+ ed on the university's site: 06 Dec 2026\n\nhttps://www.mcgill.ca/undergra
+ duate-admissions/apply/deadlines\n\nSource: University deadlines sheet
+URL:https://www.mcgill.ca/undergraduate-admissions/apply/deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:McGill University: Application deadline (high school outside Ca
+ nada and the U.S.) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf1e677901372983@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] UBC (Vancouver and Okanagan): Application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · UBC (Va
+ ncouver and Okanagan)\nApplies to: Most first-year applicants\nApplication
+ s due 15 Jan 2027\, 11:59 pm Pacific. Decisions January to July 2027. Inte
+ rnational Scholars Program documents 31 Jan (see scholarship calendar).\nC
+ hecked on the university's site: 06 Dec 2026\n\nhttps://you.ubc.ca/applyin
+ g-ubc/dates-deadlines/\n\nSource: University deadlines sheet
+URL:https://you.ubc.ca/applying-ubc/dates-deadlines/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UBC (Vancouver and Okanagan): Application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a117cda6f6b3c04b@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] University of Ottawa: Recommended application date (internatio
+ nal)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Ottawa\nApplies to: International applicants\nuOttawa recommends ap
+ plying before 15 Jan 2027 with documents by 15 Feb. Most programs for inte
+ rnational applicants close in May\; some (e.g. Human Kinetics) close 15 Ja
+ n. Check the program page.\nChecked on the university's site: 06 Dec 2026\
+ n\nhttps://www.uottawa.ca/study/undergraduate-studies/application-deadline
+ s\n\nSource: University deadlines sheet
+URL:https://www.uottawa.ca/study/undergraduate-studies/application-deadline
+ s
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Ottawa: Recommended application date (internation
+ al) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d198de9713d9a95a@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] University of Toronto: Final application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Toronto\nApplies to: All first-year applicants (OUAC or U of T Inte
+ rnational Application)\nEarly consideration was 7 Nov 2026. Applicants out
+ side Canada who have not studied in Canada and apply only to U of T can us
+ e the direct International Application. Engineering online student profile
+  also due 15 Jan.\nChecked on the university's site: 06 Dec 2026\n\nhttps:
+ //future.utoronto.ca/apply/important-application-dates\n\nSource: Universi
+ ty deadlines sheet
+URL:https://future.utoronto.ca/apply/important-application-dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Toronto: Final application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aca936e5bd1ae240@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] University of Waterloo: Engineering application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Waterloo\nApplies to: Engineering applicants\nEngineering required 
+ documents due 1 Feb 2027. Architecture has its own process.\nChecked on th
+ e university's site: 06 Dec 2026\n\nhttps://uwaterloo.ca/future-students/a
+ dmissions/application-deadlines\n\nSource: University deadlines sheet
+URL:https://uwaterloo.ca/future-students/admissions/application-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Waterloo: Engineering application deadline in 7 d
+ ays
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:402c09c34cad7696@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[US] Western University: Apply for guaranteed consideration (verify
+ )
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nCanada · Western University\nApplies to: All OUAC ap
+ plicants\nWestern's OUAC page (older) recommends applying by 15 Jan for gu
+ aranteed consideration\; later applications considered if space remains.\n
+ Checked on the university's site: 06 Dec 2026\n\nhttps://welcome.uwo.ca/ne
+ xt-steps/apply/apply-on-the-ouac.html\n\nSource: University deadlines shee
+ t
+URL:https://welcome.uwo.ca/next-steps/apply/apply-on-the-ouac.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Western University: Apply for guaranteed consideration in 7 day
+ s
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a66f35db6eb8133c@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:[EU] Bocconi University: Last day to book the online Bocconi Test
+DESCRIPTION:Date: Official (published for this cycle).\n\nItaly · Bocconi 
+ University\nApplies to: International applicants (school outside Italy)\nT
+ est booking 13 Jul 2026 - 19 Jan 2027.\nChecked on the university's site: 
+ 06 Dec 2026\n\nhttps://www.unibocconi.it/en/applying-bocconi/bachelor-and-
+ law-programs/application-and-admissions/online-bocconi-test\n\nSource: Uni
+ versity deadlines sheet
+URL:https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs
+ /application-and-admissions/online-bocconi-test
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bocconi University: Last day to book the online Bocconi Test in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beb1c2352b8ed142@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[EU] Finland: Joint application (many English-taught BSc) (Studyinf
+ o) – application deadline
+DESCRIPTION:Date: Official (published for this cycle).\nRelated in the scho
+ larship map: EU-020 Aalto tuition waivers.\n\nDeadline details: Joint appl
+ ication 7–21 Jan 2027\; some universities have separate periods from lat
+ e 2026.\nApplications open: Main window 7–21 Jan 2027 (some earlier)\nRo
+ ute / portal: Studyinfo\nFunding: Check each university\nClasses begin: Au
+ g/Sep 2027\n\nScholarships: University tuition-waiver scholarships:\nWindo
+ w: Assessed with the joint application (7–21 Jan 2027)\; some universiti
+ es have separate periods earlier.\nOpens: Jan 2027\nCoverage: Tuition waiv
+ er (partial/full)\nHow to apply: Apply through Studyinfo\; scholarship opt
+ ion inside the application.\n\nhttps://studyinfo.fi\n\nSource: Application
+  timeline workbook (updated 25 Nov 2026)
+URL:https://studyinfo.fi
+CATEGORIES:Applications\,Scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Finland: Joint application (many English-taught BSc) (Studyinfo
+ ) – application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:96aaaaca86ea0d24@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[EU] Bocconi University: Winter Session application deadline (last 
+ round for international candidates)
+DESCRIPTION:Date: Official (published for this cycle).\n\nItaly · Bocconi 
+ University\nApplies to: International applicants (school outside Italy)\nA
+ pplication window 25 Nov 2026 - 26 Jan 2027. ISU Bocconi scholarship round
+ s run separately (see Bocconi funding pages).\nChecked on the university's
+  site: 06 Dec 2026\n\nhttps://www.unibocconi.it/en\n\nSource: University d
+ eadlines sheet
+URL:https://www.unibocconi.it/en
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bocconi University: Winter Session application deadline (last r
+ ound for international candidates) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f3fc59a16397345@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:[EU] Charles University\, Faculty of Arts: English-taught bachelor'
+ s
+DESCRIPTION:Date: Official (published for this cycle).\n\nCzech Republic ·
+  Charles University\, Faculty of Arts\nApplies to: All applicants\nApplica
+ tion period 1 Oct 2026 - 31 Jan 2027.\nChecked on the university's site: 0
+ 6 Dec 2026\n\nhttps://is.cuni.cz/studium/eng/prijimacky/index.php?do=info_
+ fakulta&fak=11210\n\nSource: University deadlines sheet
+URL:https://is.cuni.cz/studium/eng/prijimacky/index.php?do=info_fakulta&fak
+ =11210
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Charles University\, Faculty of Arts: English-taught bachelor's
+  in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:14c1737671591230@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:[US] Simon Fraser University: Application deadline (high school app
+ licants)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Simon F
+ raser University\nApplies to: High school applicants incl. international\n
+ Apply through Education Planner BC\; window 1 Oct 2026 - 31 Jan 2027. Most
+  offers must be accepted by 1 May.\nChecked on the university's site: 06 D
+ ec 2026\n\nhttps://www.sfu.ca/students/admission/apply/dates-deadlines/hig
+ h-school/fall-term.html\n\nSource: University deadlines sheet
+URL:https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school
+ /fall-term.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Simon Fraser University: Application deadline (high school appl
+ icants) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:58cd86ea04b0c798@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[EA] HKBU: Main round closes (non-local\, non-Mainland)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · HKBU
+ \nApplies to: Non-local applicants (not Mainland)\nMain round 17 Nov 2026 
+ - 1 Feb 2027\, 11:59 pm HKT. Extended round 2 Feb - 31 May 2027.\nChecked 
+ on the university's site: 06 Dec 2026\n\nhttps://iss.hkbu.edu.hk/amsappl_n
+ j/eventcalendar.jsf\n\nSource: University deadlines sheet
+URL:https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HKBU: Main round closes (non-local\, non-Mainland) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb7fed8f406bb3c@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[EU] Ireland: CAO universities – application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline details:
+  1 Feb 2027 main CAO deadline\; offers May–Jul.\nApplications open: Nov 
+ 2026\nRoute / portal: CAO (or direct for some)\nNotes: International appli
+ cants: check whether your university accepts direct applications instead.\
+ nClasses begin: Sep 2027\n\nhttps://www.cao.ie\n\nSource: Application time
+ line workbook (updated 25 Nov 2026)
+URL:https://www.cao.ie
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ireland: CAO universities – application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:babbf9295121c70f@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[EU] Maastricht University: University College Maastricht
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Ma
+ astricht University\nApplies to: Non-EU/EEA applicants\nNon-EU/EEA applica
+ nts usually need a visa or residence permit.\nChecked on the university's 
+ site: 06 Dec 2026\n\nhttps://www.maastrichtuniversity.nl/education/bachelo
+ r/programmes/university-college-maastricht/admission-requirements\n\nSourc
+ e: University deadlines sheet
+URL:https://www.maastrichtuniversity.nl/education/bachelor/programmes/unive
+ rsity-college-maastricht/admission-requirements
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maastricht University: University College Maastricht in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20eb8e19d990ef99@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[EU] Sweden: documents and fee due
+DESCRIPTION:Date: Official (published for this cycle).\n\nApplication 15 Ja
+ n 2027\; documents and fee by 1 Feb 2027\; results 8 Apr 2027.\n\nhttps://
+ www.universityadmissions.se\n\nSource: Calendar extras sheet
+URL:https://www.universityadmissions.se
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sweden: documents and fee due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1dd127496099a82b@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[EU] Trinity College Dublin: Medicine (non-EU applicants)
+DESCRIPTION:Date: Official (published for this cycle).\n\nIreland · Trinit
+ y College Dublin\nApplies to: Non-EU applicants\nApplications opened 1 Nov
+  2026. EUR 55 per course\, up to 3 courses.\nChecked on the university's s
+ ite: 06 Dec 2026\n\nhttps://www.tcd.ie/courses/undergraduate/courses/medic
+ ine/\n\nSource: University deadlines sheet
+URL:https://www.tcd.ie/courses/undergraduate/courses/medicine/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trinity College Dublin: Medicine (non-EU applicants) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1cfde50de28a8bdd@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[US] Concordia University: Apply by (international)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Concord
+ ia University\nApplies to: Applicants from outside Canada\nInternational a
+ pplicants asked to apply by 1 Feb for study-permit time\; general fall dea
+ dline 1 Mar\; some programs (e.g. Communication Studies) close strictly 1 
+ Mar.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.concord
+ ia.ca/admissions/undergraduate/apply.html\n\nSource: University deadlines 
+ sheet
+URL:https://www.concordia.ca/admissions/undergraduate/apply.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concordia University: Apply by (international) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b23f3f784628a5b@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[US] University of Waterloo: Application deadline (most programs)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Waterloo\nApplies to: All programs except Engineering\nFall 2027 de
+ adline for most programs\; Engineering closes 15 Jan.\nChecked on the univ
+ ersity's site: 06 Dec 2026\n\nhttps://uwaterloo.ca/future-students/admissi
+ ons/application-deadlines\n\nSource: University deadlines sheet
+URL:https://uwaterloo.ca/future-students/admissions/application-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Waterloo: Application deadline (most programs) in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0c34e82233fc2b2@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:[EU] LUISS Guido Carli: Non-EU/Schengen applications (Luiss Test or
+  SAT/ACT/IB route)
+DESCRIPTION:Date: Official (published for this cycle).\n\nItaly · LUISS Gu
+ ido Carli\nApplies to: Non-EU/Schengen applicants\nLuiss Test 22-26 Feb 20
+ 27. For the certification route the official score must reach Luiss by 10 
+ Feb. Fee EUR 150.\nChecked on the university's site: 06 Dec 2026\n\nhttps:
+ //www.luiss.it/en/university/news-media/news/applications-are-now-open-lui
+ ss-bachelors-degree-programmes-and-single-cycle-masters-degree-programme-l
+ aw-20272028-academic-year\n\nSource: University deadlines sheet
+URL:https://www.luiss.it/en/university/news-media/news/applications-are-now
+ -open-luiss-bachelors-degree-programmes-and-single-cycle-masters-degree-pr
+ ogramme-law-20272028-academic-year
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LUISS Guido Carli: Non-EU/Schengen applications (Luiss Test or 
+ SAT/ACT/IB route) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4eb20f32d5195083@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:[EA] PolyU: Main round deadline (international/other qualifications
+ )
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · Poly
+ U\nApplies to: Non-JUPAS\, international qualifications\nEarly round close
+ d 17 Nov 2026. Application fee HK$600.\nChecked on the university's site: 
+ 06 Dec 2026\n\nhttps://www.polyu.edu.hk/saso/docdrive/Public/AdmissionLeaf
+ lets/infosheet_non_jupas_2027.pdf\n\nSource: University deadlines sheet
+URL:https://www.polyu.edu.hk/saso/docdrive/Public/AdmissionLeaflets/infoshe
+ et_non_jupas_2027.pdf
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PolyU: Main round deadline (international/other qualifications)
+  in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3cbff58a1aeb58fe@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[US] Queen's University: Smith Commerce supplementary application
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Queen's
+  University\nApplies to: Commerce applicants\nNo consolidated internationa
+ l deadline found. Residence application and deposit due 1 Jun 2027.\nCheck
+ ed on the university's site: 06 Dec 2026\n\nhttps://smith.queensu.ca/bcom/
+ program-details/admission.php\n\nSource: University deadlines sheet
+URL:https://smith.queensu.ca/bcom/program-details/admission.php
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Queen's University: Smith Commerce supplementary application in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a15d2801485de18b@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:[EA] Peking University: Undergraduate application (expected) (verif
+ y)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nChina · Peking University\nApplies to: International
+  students\nPKU has not published its 2027 undergraduate notice on its own 
+ site. A third-party guide lists 18 Dec 2026 - 19 Feb 2027\; last year's of
+ ficial window closed 28 Feb 2026.\nChecked on the university's site: 06 De
+ c 2026\n\nhttps://isd.pku.edu.cn/en/\n\nSource: University deadlines sheet
+URL:https://isd.pku.edu.cn/en/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Peking University: Undergraduate application (expected) in 7 da
+ ys
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8a48c9d760526e@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:[EA] Singapore: NUS (international qualifications) – application 
+ deadline (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\nDates differ: the scholarship master list giv
+ es 17 Feb 2027 (EA-006)\; the application timeline gives 23 Feb 2027. Conf
+ irm which is right.\n\nDeadline details: Last year: 3 Dec 2025 – 23 Feb 
+ 2026\, so expect a similar window for AY2027/28.\nApplications open: Expec
+ ted early Dec 2026\nRoute / portal: NUS online application\nFunding: ASEAN
+ /NUS scholarships – check eligibility\nClasses begin: Aug 2027\n\nhttps:
+ //nus.edu.sg/oam/admissions/international-qualifications-for-foreigners\n\
+ nSource: Application timeline workbook (updated 25 Nov 2026)
+URL:https://nus.edu.sg/oam/admissions/international-qualifications-for-fore
+ igners
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Singapore: NUS (international qualifications) – application d
+ eadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:35f7e8b221e7da63@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:[EA] Fudan University: Round 1 closes
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Fudan Un
+ iversity\nApplies to: International students (guide for Chinese-taught pro
+ grammes)\nRound 1: 1 Dec 2026 - 26 Feb 2027\, all programmes. Round 2 (1-1
+ 5 Apr 2027) for selected programmes only. English-taught programmes (UIPE 
+ etc.) may differ\; their 2027 page was not yet posted.\nChecked on the uni
+ versity's site: 06 Dec 2026\n\nhttps://iso.fudan.edu.cn/\n\nSource: Univer
+ sity deadlines sheet
+URL:https://iso.fudan.edu.cn/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fudan University: Round 1 closes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:344f1e70d4952427@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EA] Lingnan University: Main round deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · Ling
+ nan University\nApplies to: Overseas applicants with international qualifi
+ cations\nEarly round closed 30 Nov 2026\; final round 30 Jun 2027.\nChecke
+ d on the university's site: 06 Dec 2026\n\nhttps://www.ln.edu.hk/admission
+ s/ug/apply-now/overseas-and-mainland-applicants-holding-international-qual
+ ifications\n\nSource: University deadlines sheet
+URL:https://www.ln.edu.hk/admissions/ug/apply-now/overseas-and-mainland-app
+ licants-holding-international-qualifications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lingnan University: Main round deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:28d3149f94a450a0@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EA] Shanghai Jiao Tong University: Chinese-taught programs: Round 
+ 2 closes
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Shanghai
+  Jiao Tong University\nApplies to: International students\, Chinese-taught
+  undergraduate\nRound 3 closes 31 Mar 2027.\nChecked on the university's s
+ ite: 06 Dec 2026\n\nhttps://en.sjtu.edu.cn/study-sjtu/prospective/degree-p
+ rograms/387\n\nSource: University deadlines sheet
+URL:https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Jiao Tong University: Chinese-taught programs: Round 2
+  closes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2e8f172ba8392b39@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EA] Tsinghua University: Round 2 closes (international undergradua
+ te)
+DESCRIPTION:Date: Official (published for this cycle).\nCorrects the applic
+ ation timeline workbook\, which gives 27 Feb 2027.\n\nChina · Tsinghua Un
+ iversity\nApplies to: International undergraduate applicants\nRound 2: 21 
+ Nov 2026\, 8:00 - 28 Feb 2027\, 17:00. Results by early May 2027. Applican
+ ts must be 18 by 1 Sep 2027.\nChecked on the university's site: 06 Dec 202
+ 6\n\nhttps://international.join-tsinghua.edu.cn/Admission1/Schedule.htm\n\
+ nSource: University deadlines sheet
+URL:https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tsinghua University: Round 2 closes (international undergraduat
+ e) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ec7ba2327d738b5b@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EA] Zhejiang University: Main application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Zhejiang
+  University\nApplies to: International students\nSome majors close 31 May 
+ 2027. CSCA report required for undergraduate applicants. Fee RMB 800.\nChe
+ cked on the university's site: 06 Dec 2026\n\nhttps://iczu.zju.edu.cn/admi
+ ssionsen/2026/1110/c95498a3225495/page.htm\n\nSource: University deadlines
+  sheet
+URL:https://iczu.zju.edu.cn/admissionsen/2026/1110/c95498a3225495/page.htm
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zhejiang University: Main application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff52deb5dc7a0d71@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EU] Charles University\, Faculty of Social Sciences: Early-bird de
+ adline (recommended for visa countries)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCzech Republic ·
+  Charles University\, Faculty of Social Sciences\nApplies to: All applican
+ ts\nEnglish bachelor's incl. Economics and Finance\, PPE\, Social Sciences
+ . Regular deadline 30 Apr 2027. Fee CZK 1\,000.\nChecked on the university
+ 's site: 06 Dec 2026\n\nhttps://is.cuni.cz/studium/eng/prijimacky/index.ph
+ p?do=info_fakulta&fak=11230\n\nSource: University deadlines sheet
+URL:https://is.cuni.cz/studium/eng/prijimacky/index.php?do=info_fakulta&fak
+ =11230
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Charles University\, Faculty of Social Sciences: Early-bird dea
+ dline (recommended for visa countries) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a52e05cc7ee9bf14@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EU] University of Antwerp: Upload documents for content and level 
+ screening
+DESCRIPTION:Date: Official (published for this cycle).\n\nBelgium · Univer
+ sity of Antwerp\nApplies to: Non-EEA applicants without a Belgian residenc
+ e permit\nApplication opened 4 Nov 2026\; legalised hard copies due 31 May
+  2027. One programme page lists 19 Feb.\nChecked on the university's site:
+  06 Dec 2026\n\nhttps://www.uantwerpen.be/en/study/admission-and-enrolment
+ /admission/procedure/\n\nSource: University deadlines sheet
+URL:https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/pr
+ ocedure/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Antwerp: Upload documents for content and level s
+ creening in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:974fa29e42a243f2@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[EU] University of Groningen: Early Bird window closes (decision wi
+ thin 15 working days)
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Un
+ iversity of Groningen\nApplies to: Applicants with a non-Dutch diploma\nOp
+ tional Early Bird route\, 1 Oct 2026 - 28 Feb 2027.\nChecked on the univer
+ sity's site: 06 Dec 2026\n\nhttps://www.rug.nl/education/application-enrol
+ ment-tuition-fees/admission/non-dutch-qualification/early-bird-application
+ s?lang=en\n\nSource: University deadlines sheet
+URL:https://www.rug.nl/education/application-enrolment-tuition-fees/admissi
+ on/non-dutch-qualification/early-bird-applications?lang=en
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Groningen: Early Bird window closes (decision wit
+ hin 15 working days) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f3e410f459089434@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[EU] Belgium: KU Leuven – application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline details:
+  1 Mar 2027 non-EEA\; 1 Jun 2027 EEA\; some engineering programmes 15 Jan 
+ 2027.\nApplications open: Oct 2026\nRoute / portal: KU Leuven / Study in F
+ landers\nNotes: Non-EEA deadlines are usually earlier than EEA.\nClasses b
+ egin: Sep 2027\n\nhttps://www.studyinflanders.be/practical-information/how
+ -to-apply\n\nSource: Application timeline workbook (updated 25 Nov 2026)
+URL:https://www.studyinflanders.be/practical-information/how-to-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Belgium: KU Leuven – application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:80fc38eed49576ba@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[EU] University of Padova: Second call for international applicants
+  closes
+DESCRIPTION:Date: Official (published for this cycle).\n\nItaly · Universi
+ ty of Padova\nApplies to: International applicants with foreign qualificat
+ ions\nInternational calendar: 2nd call 1 Dec 2026 - 1 Mar 2027\; 3rd call 
+ (1 Apr - 1 Jun) only for EU and non-EU residing in Italy. Programme pages 
+ list 7 Mar for non-EU residing abroad: check your programme.\nChecked on t
+ he university's site: 06 Dec 2026\n\nhttps://dissgea.unipd.it/en/internati
+ onal-students-202728-applications\n\nSource: University deadlines sheet
+URL:https://dissgea.unipd.it/en/international-students-202728-applications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Padova: Second call for international applicants 
+ closes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:28fd9032559672b4@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] Carleton University: Application deadline (documents from outs
+ ide Canada/US) (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nCanada · Carleton University\nApplies to: Internatio
+ nal applicants\nThe undergraduate calendar says 1 Mar 2027 for applicants 
+ whose documents originate outside Canada/US\; the admissions timeline says
+  1 Apr 2027. Use the earlier date.\nChecked on the university's site: 06 D
+ ec 2026\n\nhttps://admissions.carleton.ca/deadlines/\n\nSource: University
+  deadlines sheet
+URL:https://admissions.carleton.ca/deadlines/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carleton University: Application deadline (documents from outsi
+ de Canada/US) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a4e5563be593f2da@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] Dalhousie University: Application deadline (most programs)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Dalhous
+ ie University\nApplies to: Applicants from Canada and all other countries\
+ nAcademic calendar deadline\; other programs may be considered later if sp
+ ace remains.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www
+ .dal.ca/admissions/dates-and-deadlines.html\n\nSource: University deadline
+ s sheet
+URL:https://www.dal.ca/admissions/dates-and-deadlines.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dalhousie University: Application deadline (most programs) in 7
+  days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5aa7af9f21fe03fc@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] McGill University: Supporting documents due (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nCanada · McGill University\nApplies to: Ap
+ plicants from high schools outside Canada/US\nFrom McGill's 2026-27 deadli
+ ne sheet. Confirm for 2027.\nChecked on the university's site: 06 Dec 2026
+ \n\nhttps://www.mcgill.ca/undergraduate-admissions/apply/deadlines\n\nSour
+ ce: University deadlines sheet
+URL:https://www.mcgill.ca/undergraduate-admissions/apply/deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:McGill University: Supporting documents due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52d9f87c61539a72@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] University of Alberta: Application deadline (most programs)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Alberta\nApplies to: Most programs\nSome programs have extended dea
+ dlines. Offer acceptance by 1 May for offers made by 1 April.\nChecked on 
+ the university's site: 06 Dec 2026\n\nhttps://www.ualberta.ca/en/admission
+ s/how-to-apply/dates-deadlines/index.html\n\nSource: University deadlines 
+ sheet
+URL:https://www.ualberta.ca/en/admissions/how-to-apply/dates-deadlines/inde
+ x.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Alberta: Application deadline (most programs) in 
+ 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c5224f6b8349edb6@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[US] University of Calgary: Application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · Univers
+ ity of Calgary\nApplies to: All fall 2027 undergraduate applicants\nPortfo
+ lios by 15 Jan 2027 for earlier consideration. Most offers by 1 May.\nChec
+ ked on the university's site: 06 Dec 2026\n\nhttps://www.ucalgary.ca/futur
+ e-students/undergraduate\n\nSource: University deadlines sheet
+URL:https://www.ucalgary.ca/future-students/undergraduate
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Calgary: Application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:333fd24131bfd07d@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:[EU] University of Trento: Non-EU application deadline (expected) (
+ expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nItaly · University of Trento\nApplies to: 
+ Non-EU applicants residing abroad\n2027/28 call expected around December 2
+ 026. Last cycle's programme pages: 4 Mar 2026\, 12:00 CET.\nChecked on the
+  university's site: 06 Dec 2026\n\nhttps://corsi.unitn.it/en/international
+ -management/enrollment/admission-non-europeans\n\nSource: University deadl
+ ines sheet
+URL:https://corsi.unitn.it/en/international-management/enrollment/admission
+ -non-europeans
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Trento: Non-EU application deadline (expected) in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffd296b3440ca7ff@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:[EA] CUHK-Shenzhen: Regular Round deadline (international)
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · CUHK-She
+ nzhen\nApplies to: International undergraduate applicants\n23:59:59 China 
+ time. Early Bird closed 1 Nov 2026. Rolling admission results from 2027 en
+ try.\nChecked on the university's site: 06 Dec 2026\n\nhttps://intladmissi
+ ons.cuhk.edu.cn/en/page/190\n\nSource: University deadlines sheet
+URL:https://intladmissions.cuhk.edu.cn/en/page/190
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CUHK-Shenzhen: Regular Round deadline (international) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:227578d831712be4@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:[EU] University of Padova: English-taught bachelor's: non-EU residi
+ ng outside Italy
+DESCRIPTION:Date: Official (published for this cycle).\n\nItaly · Universi
+ ty of Padova\nApplies to: Non-EU applicants residing outside Italy\nWindow
+  7 Jan - 7 Mar 2027\, 23:59 CET\, on apply.unipd.it programme pages (e.g. 
+ Economics\, Physics\, Information Engineering).\nChecked on the university
+ 's site: 06 Dec 2026\n\nhttps://www.unipd.it/en/studiare-inglese-come-fare
+ -domanda\n\nSource: University deadlines sheet
+URL:https://www.unipd.it/en/studiare-inglese-come-fare-domanda
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Padova: English-taught bachelor's: non-EU residin
+ g outside Italy in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ef525b15bca8c59d@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:[EU] Danish universities (DTU\, Copenhagen\, Aarhus...): Quota 2 / 
+ international qualifications\, 12:00 noon (optagelse.dk)
+DESCRIPTION:Date: Official (published for this cycle).\n\nDenmark · Danish
+  universities (DTU\, Copenhagen\, Aarhus...)\nApplies to: Applicants with 
+ non-Danish qualifications incl. IB\nSet by the ministerial order every yea
+ r. Some programmes need tests or extra material by 15 Mar. Final diploma (
+ DTU) by 5 Jul. Non-EU students pay tuition.\nChecked on the university's s
+ ite: 06 Dec 2026\n\nhttps://studyindenmark.dk/study-options/how-to-apply\n
+ \nSource: University deadlines sheet
+URL:https://studyindenmark.dk/study-options/how-to-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Danish universities (DTU\, Copenhagen\, Aarhus...): Quota 2 / i
+ nternational qualifications\, 12:00 noon (optagelse.dk) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5e167af15d758da6@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:[EU] Erasmus University Rotterdam: Communication and Media
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Er
+ asmus University Rotterdam\nApplies to: All applicants\nNo separate non-EE
+ A date.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.eur.
+ nl/en/bachelor/international-bachelor-communication-and-media/application\
+ n\nSource: University deadlines sheet
+URL:https://www.eur.nl/en/bachelor/international-bachelor-communication-and
+ -media/application
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erasmus University Rotterdam: Communication and Media in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1b38e41c450df71d@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:[EU] Leiden University College (The Hague): Liberal Arts and Scienc
+ es: regular deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Le
+ iden University College (The Hague)\nApplies to: All applicants\nEarly bir
+ d deadline was 1 Dec 2026\; LUC strongly encourages non-EU nationals to ap
+ ply early because of visa processing.\nChecked on the university's site: 0
+ 6 Dec 2026\n\nhttps://www.universiteitleiden.nl/en/education/study-program
+ mes/bachelor/liberal-arts-and-sciences-global-challenges-leiden-university
+ -college/admission-and-application/application-deadlines\n\nSource: Univer
+ sity deadlines sheet
+URL:https://www.universiteitleiden.nl/en/education/study-programmes/bachelo
+ r/liberal-arts-and-sciences-global-challenges-leiden-university-college/ad
+ mission-and-application/application-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leiden University College (The Hague): Liberal Arts and Science
+ s: regular deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fb98c1eec8a16d38@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:[EU] Maastricht University: Economics and Business Economics: admis
+ sion tasks
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Ma
+ astricht University\nApplies to: Non-EU/EEA applicants\nUltimate deadline 
+ 15 Mar 2027\, 23:59 CET.\nChecked on the university's site: 06 Dec 2026\n\
+ nhttps://www.maastrichtuniversity.nl/education/bachelor/programmes/economi
+ cs-and-business-economics/admission-requirements\n\nSource: University dea
+ dlines sheet
+URL:https://www.maastrichtuniversity.nl/education/bachelor/programmes/econo
+ mics-and-business-economics/admission-requirements
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maastricht University: Economics and Business Economics: admiss
+ ion tasks in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e77d510798ca1c3@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:[EU] TalTech (Tallinn University of Technology): Application deadli
+ ne for non-EU citizens
+DESCRIPTION:Date: Official (published for this cycle).\n\nEstonia · TalTec
+ h (Tallinn University of Technology)\nApplies to: Non-EU citizens\nWindow 
+ 1 Feb - 22 Mar 2027 (OECD citizens to 1 May). English proof needed by the 
+ deadline.\nChecked on the university's site: 06 Dec 2026\n\nhttps://taltec
+ h.ee/en/apply\n\nSource: University deadlines sheet
+URL:https://taltech.ee/en/apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TalTech (Tallinn University of Technology): Application deadlin
+ e for non-EU citizens in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52b005caecf62f5c@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:[US] York University: Application deadline (international)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCanada · York Un
+ iversity\nApplies to: International students\nSchulich BBA supplementary a
+ pplication 1 Feb 2027\; international Supplementary Information Form 20 Ma
+ r 2027.\nChecked on the university's site: 06 Dec 2026\n\nhttps://futurest
+ udents.yorku.ca/requirements/deadlines\n\nSource: University deadlines she
+ et
+URL:https://futurestudents.yorku.ca/requirements/deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:York University: Application deadline (international) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32bb4a9ce2107a5f@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[EA] Shanghai Jiao Tong University: English-taught Engineering Clus
+ ter: Regular application (also Chinese-taught Round 3)
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Shanghai
+  Jiao Tong University\nApplies to: International students\nEarly Action cl
+ osed 1 Nov 2026. Global Institute of Future Technology programmes use the 
+ Common App.\nChecked on the university's site: 06 Dec 2026\n\nhttps://en.s
+ jtu.edu.cn/study-sjtu/prospective/degree-programs/278\n\nSource: Universit
+ y deadlines sheet
+URL:https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Jiao Tong University: English-taught Engineering Clust
+ er: Regular application (also Chinese-taught Round 3) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0b7b086300ca5ca@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[EU] Charles University\, Faculty of Humanities: Liberal Arts and H
+ umanities (English)
+DESCRIPTION:Date: Official (published for this cycle).\n\nCzech Republic ·
+  Charles University\, Faculty of Humanities\nApplies to: All applicants\nO
+ nline entrance exam 24 Apr 2027\; secondary diploma by 30 Sep 2027.\nCheck
+ ed on the university's site: 06 Dec 2026\n\nhttps://fhs.cuni.cz/FHSENG-524
+ .html\n\nSource: University deadlines sheet
+URL:https://fhs.cuni.cz/FHSENG-524.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Charles University\, Faculty of Humanities: Liberal Arts and Hu
+ manities (English) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e427d6362f33aa50@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[EU] Czech Technical University in Prague: English-taught bachelor'
+ s (faculty deadlines vary) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nCzech Republic · Czech Technical Universit
+ y in Prague\nApplies to: Self-paying applicants\nLast cycle e.g. Transport
+ ation Sciences 31 Mar 2026\; Nuclear Sciences 30 Jun 2026. Tuition about C
+ ZK 55\,000 per semester.\nChecked on the university's site: 06 Dec 2026\n\
+ nhttps://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu\n\nSou
+ rce: University deadlines sheet
+URL:https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Czech Technical University in Prague: English-taught bachelor's
+  (faculty deadlines vary) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11e8911f756fa2ce@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[EU] ETH Zurich: Application with a foreign certificate (one progra
+ mme)
+DESCRIPTION:Date: Official (published for this cycle).\n\nSwitzerland · ET
+ H Zurich\nApplies to: Foreign secondary certificate holders\nWindow 1 Dec 
+ 2026 - 31 Mar 2027\, 23:59 CET\; German certificate also by 31 Mar. Bachel
+ or's are taught in German.\nChecked on the university's site: 06 Dec 2026\
+ n\nhttps://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation
+ -certificate/dates.html\n\nSource: University deadlines sheet
+URL:https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation
+ -certificate/dates.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ETH Zurich: Application with a foreign certificate (one program
+ me) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5298060b8ce4cc7b@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[EU] UCLouvain: Application deadline (non-EU needing a visa) (expec
+ ted)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nBelgium · UCLouvain\nApplies to: Non-EU ap
+ plicants not resident in Belgium\nLast cycle's date (31 Mar 2026). Final e
+ quivalence decision must be included. Mostly French-taught.\nChecked on th
+ e university's site: 06 Dec 2026\n\nhttps://uclouvain.be/en/enrolment/appl
+ ication-deadlines\n\nSource: University deadlines sheet
+URL:https://uclouvain.be/en/enrolment/application-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UCLouvain: Application deadline (non-EU needing a visa) in 7 da
+ ys
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0533fe5d6da26412@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[EU] Université libre de Bruxelles (ULB): Application and equivale
+ nce proof for the visa procedure (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nBelgium · Université libre de Bruxelles (
+ ULB)\nApplies to: Non-EU applicants\nULB advises applying between mid-Febr
+ uary and 31 March for the visa route\; final-year students show their equi
+ valence application by 15 Jul. EUR 200 fee. Mostly French-taught.\nChecked
+  on the university's site: 06 Dec 2026\n\nhttps://www.ulb.be/en/enrolment/
+ useful-information-for-foreign-students\n\nSource: University deadlines sh
+ eet
+URL:https://www.ulb.be/en/enrolment/useful-information-for-foreign-students
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Université libre de Bruxelles (ULB): Application and equivalen
+ ce proof for the visa procedure in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37a586f840f04fbd@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[EU] Vrije Universiteit Brussel (VUB): Application deadline (foreig
+ n diploma + student visa)
+DESCRIPTION:Date: Official (published for this cycle).\n\nBelgium · Vrije 
+ Universiteit Brussel (VUB)\nApplies to: Non-EEA applicants\nApply before 1
+  Apr 2027 (last day 31 Mar). Language certificate may follow by 30 Jun.\nC
+ hecked on the university's site: 06 Dec 2026\n\nhttps://www.vub.be/en/stud
+ ying-vub/apply-and-enrol-vub/admission-requirements-and-deadlines/when-can
+ -you-apply\n\nSource: University deadlines sheet
+URL:https://www.vub.be/en/studying-vub/apply-and-enrol-vub/admission-requir
+ ements-and-deadlines/when-can-you-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vrije Universiteit Brussel (VUB): Application deadline (foreign
+  diploma + student visa) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:354f38abba4a8be5@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[EU] Erasmus University Rotterdam: Most programmes: non-EEA deadlin
+ e
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Er
+ asmus University Rotterdam\nApplies to: Non-EEA applicants\nE.g. Arts and 
+ Culture Studies\, History. English proof by 1 May.\nChecked on the univers
+ ity's site: 06 Dec 2026\n\nhttps://www.eur.nl/en/bachelor/international-ba
+ chelor-arts-and-culture-studies/application\n\nSource: University deadline
+ s sheet
+URL:https://www.eur.nl/en/bachelor/international-bachelor-arts-and-culture-
+ studies/application
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erasmus University Rotterdam: Most programmes: non-EEA deadline
+  in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7ff672f4531f0b10@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[EU] Ghent University: Online application (non-EEA needing a visa)
+DESCRIPTION:Date: Official (published for this cycle).\n\nBelgium · Ghent 
+ University\nApplies to: Non-EEA applicants needing a visa\nNon-EEA diploma
+ s need an equivalence check plus proof of access to university in the home
+  country.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.ug
+ ent.be/prospect/en/administration/application/application-degree/deadlines
+ .htm\n\nSource: University deadlines sheet
+URL:https://www.ugent.be/prospect/en/administration/application/application
+ -degree/deadlines.htm
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ghent University: Online application (non-EEA needing a visa) i
+ n 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8f1f2add01f6d2@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[EU] Leiden University: Most programmes: non-EU/EEA applicants need
+ ing a visa
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Le
+ iden University\nApplies to: Non-EU/EEA applicants needing a visa or resid
+ ence permit\nE.g. International Studies\, Data Science & AI.\nChecked on t
+ he university's site: 06 Dec 2026\n\nhttps://www.universiteitleiden.nl/en/
+ education/study-programmes/bachelor/international-studies/admission-and-ap
+ plication/application-deadlines\n\nSource: University deadlines sheet
+URL:https://www.universiteitleiden.nl/en/education/study-programmes/bachelo
+ r/international-studies/admission-and-application/application-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leiden University: Most programmes: non-EU/EEA applicants needi
+ ng a visa in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e1b9bfcc7054721a@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[EU] Maastricht University: Science\, Biomedical Sciences and other
+  programmes
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Ma
+ astricht University\nApplies to: Non-EU/EEA applicants\nMaastricht Science
+  Programme\, Urban Sustainability Studies\, Biomedical Sciences\, Sustaina
+ ble Bioscience. Visa file by 30 Jun.\nChecked on the university's site: 06
+  Dec 2026\n\nhttps://www.maastrichtuniversity.nl/education/bachelor/progra
+ mmes/maastricht-science-programme/admission-requirements\n\nSource: Univer
+ sity deadlines sheet
+URL:https://www.maastrichtuniversity.nl/education/bachelor/programmes/maast
+ richt-science-programme/admission-requirements
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maastricht University: Science\, Biomedical Sciences and other 
+ programmes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8fe719c2f78365df@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[EU] TU Delft: Complete application\, other programmes (internation
+ al diploma)
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · TU
+  Delft\nApplies to: Applicants with an international diploma\nStudents wit
+ h international prior education must submit their complete application bef
+ ore 1 April (e.g. Applied Mathematics).\nChecked on the university's site:
+  06 Dec 2026\n\nhttps://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/
+ tw/bachelor-of-applied-mathematics/from-application-to-enrollment/applicat
+ ion-procedure\n\nSource: University deadlines sheet
+URL:https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/tw/bachelor-o
+ f-applied-mathematics/from-application-to-enrollment/application-procedure
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TU Delft: Complete application\, other programmes (internationa
+ l diploma) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f7937a2e2f2aad7@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[EU] University of Amsterdam: Application deadline for students nee
+ ding a visa or UvA housing
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Un
+ iversity of Amsterdam\nApplies to: Non-EU/EEA applicants\nGeneral UvA rule
+ : deadlines fall between 1 Feb and 1 Apr\; 1 Apr is final for non-EU appli
+ cants needing a visa or housing.\nChecked on the university's site: 06 Dec
+  2026\n\nhttps://www.uva.nl/en/education/open-days/bachelors/bachelors-wee
+ k/admissions.html\n\nSource: University deadlines sheet
+URL:https://www.uva.nl/en/education/open-days/bachelors/bachelors-week/admi
+ ssions.html
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Amsterdam: Application deadline for students need
+ ing a visa or UvA housing in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d14a419f6acc57a0@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:[EU] Universidad Carlos III de Madrid: Early admission for internat
+ ional students (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nSpain · Universidad Carlos III de Madrid\nApplies to
+ : Students with foreign qualifications\nWindow 5 Oct 2026 - 2 Apr 2027 (ye
+ ar not stated on the page)\; places fill on a rolling basis. Several bache
+ lor's fully in English.\nChecked on the university's site: 06 Dec 2026\n\n
+ https://www.uc3m.es/bachelor-degree/admission/application/international-st
+ udents/early-admission/deadline\n\nSource: University deadlines sheet
+URL:https://www.uc3m.es/bachelor-degree/admission/application/international
+ -students/early-admission/deadline
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Universidad Carlos III de Madrid: Early admission for internati
+ onal students in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2ffb79befa4568d@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:[EU] Sweden: admission results
+DESCRIPTION:Date: Official (published for this cycle).\n\nResults 8 Apr 202
+ 7.\n\nhttps://www.universityadmissions.se\n\nSource: Calendar extras sheet
+URL:https://www.universityadmissions.se
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:00bfa845ba56712e@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:[EA] Fudan University: Round 2 closes (selected programmes)
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Fudan Un
+ iversity\nApplies to: International students\nRound 2: 1-15 Apr 2027\, onl
+ y for programmes with places left after Round 1.\nChecked on the universit
+ y's site: 06 Dec 2026\n\nhttps://iso.fudan.edu.cn/\n\nSource: University d
+ eadlines sheet
+URL:https://iso.fudan.edu.cn/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fudan University: Round 2 closes (selected programmes) in 7 day
+ s
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ee545efc42eb192@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:[EU] University of Tartu: Bachelor's applications (international)
+DESCRIPTION:Date: Official (published for this cycle).\n\nEstonia · Univer
+ sity of Tartu\nApplies to: International applicants\nWindow 2 Jan - 15 Apr
+  2027\; results 1 Jun. EUR 100 fee covers two programmes.\nChecked on the 
+ university's site: 06 Dec 2026\n\nhttps://ut.ee/en/content/bachelors-and-m
+ asters-studies-university-tartu\n\nSource: University deadlines sheet
+URL:https://ut.ee/en/content/bachelors-and-masters-studies-university-tartu
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Tartu: Bachelor's applications (international) in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2791a80c296cfde9@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:[EA] CUHK-Shenzhen: Late Round deadline (very limited scholarships)
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · CUHK-She
+ nzhen\nApplies to: International undergraduate applicants\nEnglish test re
+ sults and conditional documents due 28 May 2027.\nChecked on the universit
+ y's site: 06 Dec 2026\n\nhttps://intladmissions.cuhk.edu.cn/en/page/190\n\
+ nSource: University deadlines sheet
+URL:https://intladmissions.cuhk.edu.cn/en/page/190
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CUHK-Shenzhen: Late Round deadline (very limited scholarships) 
+ in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed50c3149603b299@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[EU] Charles University\, Faculty of Mathematics and Physics: Appli
+ cation final deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nCzech Republic ·
+  Charles University\, Faculty of Mathematics and Physics\nApplies to: All 
+ applicants\nApplication platform opens December 2026. Fee CZK 1\,500.\nChe
+ cked on the university's site: 06 Dec 2026\n\nhttps://www.mff.cuni.cz/en/a
+ dmissions/costs-and-dates\n\nSource: University deadlines sheet
+URL:https://www.mff.cuni.cz/en/admissions/costs-and-dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Charles University\, Faculty of Mathematics and Physics: Applic
+ ation final deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f787936ff04b616a@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[EU] Charles University\, Faculty of Social Sciences: Regular deadl
+ ine
+DESCRIPTION:Date: Official (published for this cycle).\n\nCzech Republic ·
+  Charles University\, Faculty of Social Sciences\nApplies to: All applican
+ ts\nEarly-bird (28 Feb) strongly recommended if you need a visa.\nChecked 
+ on the university's site: 06 Dec 2026\n\nhttps://is.cuni.cz/studium/eng/pr
+ ijimacky/index.php?do=info_fakulta&fak=11230\n\nSource: University deadlin
+ es sheet
+URL:https://is.cuni.cz/studium/eng/prijimacky/index.php?do=info_fakulta&fak
+ =11230
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Charles University\, Faculty of Social Sciences: Regular deadli
+ ne in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cee1993c062c0a0a@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[EU] EPFL: Application (validated and paid) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nSwitzerland · EPFL\nApplies to: All applic
+ ants\nUsual window mid-Nov - 30 Apr\; 2027 page not confirmed. French B2 r
+ equired\; some non-EU certificates only via the entrance exam.\nChecked on
+  the university's site: 06 Dec 2026\n\nhttps://www.epfl.ch/education/admis
+ sion/admission-2/bachelor-admission-criteria-and-application/how-to-apply/
+ \n\nSource: University deadlines sheet
+URL:https://www.epfl.ch/education/admission/admission-2/bachelor-admission-
+ criteria-and-application/how-to-apply/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EPFL: Application (validated and paid) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2891a0f8b5c0cd77@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[EU] France (DAP): universities answer by
+DESCRIPTION:Date: Official (published for this cycle).\n\nCampus France DAP
+ : university answers by 30 Apr 2027\; confirm by 31 May.\n\nhttps://www.ca
+ mpusfrance.org/en/application-higher-education-france\n\nSource: Calendar 
+ extras sheet
+URL:https://www.campusfrance.org/en/application-higher-education-france
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f55dff9ccc40671@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[EU] Netherlands: general national deadline (Studielink)
+DESCRIPTION:Date: Official (published for this cycle).\n\n1 May 2027 genera
+ l national deadline\; institutions may set earlier ones.\n\nhttps://www.st
+ udielink.nl\n\nSource: Calendar extras sheet
+URL:https://www.studielink.nl
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Netherlands: general national deadline (Studielink) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dcb41def4a51920d@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[EU] TU Eindhoven: Other programmes
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · TU
+  Eindhoven\nApplies to: All applicants\nNon-EU applicants should apply wel
+ l before this for the visa.\nChecked on the university's site: 06 Dec 2026
+ \n\nhttps://www.tue.nl/en/education/bachelor-college/selection\n\nSource: 
+ University deadlines sheet
+URL:https://www.tue.nl/en/education/bachelor-college/selection
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TU Eindhoven: Other programmes in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbad09dc616f9165@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[EU] University of Groningen: General application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nNetherlands · Un
+ iversity of Groningen\nApplies to: All applicants (non-fixed-quota program
+ mes)\nNon-EU/EEA: language results and immigration application by 1 Jul 20
+ 27. Non-EU fee 2027-28 about EUR 14\,400.\nChecked on the university's sit
+ e: 06 Dec 2026\n\nhttps://www.rug.nl/education/application-enrolment-tuiti
+ on-fees/admission/application-deadlines/bachelor-application-deadlines\n\n
+ Source: University deadlines sheet
+URL:https://www.rug.nl/education/application-enrolment-tuition-fees/admissi
+ on/application-deadlines/bachelor-application-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Groningen: General application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:317f087baaa6a470@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[US] University of Ottawa: Many programs close for international ap
+ plicants (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nCanada · University of Ottawa\nApplies to: Internati
+ onal applicants (program-specific)\nExample program pages list 1 May 2027 
+ with documents due 15 May. Deadlines vary by program.\nChecked on the univ
+ ersity's site: 06 Dec 2026\n\nhttps://www.uottawa.ca/study/undergraduate-s
+ tudies/application-deadlines\n\nSource: University deadlines sheet
+URL:https://www.uottawa.ca/study/undergraduate-studies/application-deadline
+ s
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Ottawa: Many programs close for international app
+ licants in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3f489eaae4346012@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:[EU] ELTE (Eötvös Loránd University): International Business Eco
+ nomics BA (self-funded)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHungary · ELTE (
+ Eötvös Loránd University)\nApplies to: Self-funded international applic
+ ants\nEarliest listed BA deadline\; many BA programmes close 31 May 2027.\
+ nChecked on the university's site: 06 Dec 2026\n\nhttps://www.elte.hu/en/i
+ nternational-business-economics\n\nSource: University deadlines sheet
+URL:https://www.elte.hu/en/international-business-economics
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ELTE (Eötvös Loránd University): International Business Econ
+ omics BA (self-funded) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49b8c0e003f8c4ab@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:[EA] EdUHK: Late round deadline (international qualifications) (exp
+ ected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nHong Kong · EdUHK\nApplies to: Internation
+ al applicants\nProvisional\; subject to programme discretion and places.\n
+ Checked on the university's site: 06 Dec 2026\n\nhttps://www.apply.eduhk.h
+ k/ug/nonlocal_dates\n\nSource: University deadlines sheet
+URL:https://www.apply.eduhk.hk/ug/nonlocal_dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EdUHK: Late round deadline (international qualifications) in 7 
+ days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:be77b2e9ba16759d@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:[EA] PolyU: Extended round deadline (international students only)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · Poly
+ U\nApplies to: International students\nExtended round for international st
+ udents only.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www
+ .polyu.edu.hk/study/ug/admissions/international-other-qualifications/inter
+ national-other-qualifications-key-dates\n\nSource: University deadlines sh
+ eet
+URL:https://www.polyu.edu.hk/study/ug/admissions/international-other-qualif
+ ications/international-other-qualifications-key-dates
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PolyU: Extended round deadline (international students only) in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c6282a8a1a3f55c@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:[EU] Budapest University of Technology (BME): International BSc app
+ lications for September (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nHungary · Budapest University of Technolog
+ y (BME)\nApplies to: Fee-paying international applicants\nLast cycle: 1 Ap
+ r - 15 May 2026. BSc applicants sit an entrance exam.\nChecked on the univ
+ ersity's site: 06 Dec 2026\n\nhttps://www.bme.hu/en/news/260407/bme-intern
+ ational-application-process-foreign-students\n\nSource: University deadlin
+ es sheet
+URL:https://www.bme.hu/en/news/260407/bme-international-application-process
+ -foreign-students
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Budapest University of Technology (BME): International BSc appl
+ ications for September in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4539e4519d11fd@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:[EU] Sapienza University of Rome: Pre-selection on MoveIn closes (e
+ xpected) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nItaly · Sapienza University of Rome\nAppli
+ es to: Non-EU applicants residing abroad\nLast cycle: pre-selection 22 Dec
+  2025 - 15 May 2026\, then Universitaly pre-enrolment by 30 Jun. Italian-t
+ aught courses need the ITA L2 B2 test by 15 Jun 2027.\nChecked on the univ
+ ersity's site: 06 Dec 2026\n\nhttps://www.uniroma1.it/en/pagina/call-appli
+ cations-english-taught-programmes\n\nSource: University deadlines sheet
+URL:https://www.uniroma1.it/en/pagina/call-applications-english-taught-prog
+ rammes
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sapienza University of Rome: Pre-selection on MoveIn closes (ex
+ pected) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:db90c486f40cc8cf@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:[EU] WU Vienna: Business and Economics (English): online registrati
+ on
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustria · WU Vie
+ nna\nApplies to: All applicants\nRegistration 1 Mar - 24 May 2027\, then t
+ he spring selection procedure. Non-EU certificate holders: full applicatio
+ n by 5 Sep (older page).\nChecked on the university's site: 06 Dec 2026\n\
+ nhttps://www.wu.ac.at/en/programs/bachelors-programs/business-and-economic
+ s/overview\n\nSource: University deadlines sheet
+URL:https://www.wu.ac.at/en/programs/bachelors-programs/business-and-econom
+ ics/overview
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WU Vienna: Business and Economics (English): online registratio
+ n in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2fac008254d1aaf7@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EA] HKBU: Extended round closes (non-local)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · HKBU
+ \nApplies to: Non-local applicants (not Mainland)\nExtended round 2 Feb - 
+ 31 May 2027\, 11:59 pm HKT.\nChecked on the university's site: 06 Dec 2026
+ \n\nhttps://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf\n\nSource: Univer
+ sity deadlines sheet
+URL:https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HKBU: Extended round closes (non-local) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:132876cc6edb2698@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EA] XJTLU: General application deadline (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nChina · XJTLU\nApplies to: International undergradua
+ te applicants\nXJTLU's scholarship page says to contact admissions by 31 M
+ ay 2027\; the how-to-apply page did not yet show 2027 dates.\nChecked on t
+ he university's site: 06 Dec 2026\n\nhttps://www.xjtlu.edu.cn/en/admission
+ s/global/how-to-apply\n\nSource: University deadlines sheet
+URL:https://www.xjtlu.edu.cn/en/admissions/global/how-to-apply
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:XJTLU: General application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d752d460c9010d71@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EA] Zhejiang University: Deadline for certain majors
+DESCRIPTION:Date: Official (published for this cycle).\n\nChina · Zhejiang
+  University\nApplies to: International students\nApplies to the majors lis
+ ted with 31 May in the 2027 English-taught programme notes.\nChecked on th
+ e university's site: 06 Dec 2026\n\nhttps://iczu.zju.edu.cn/admissionsen/2
+ 026/1110/c95498a3225495/page.htm\n\nSource: University deadlines sheet
+URL:https://iczu.zju.edu.cn/admissionsen/2026/1110/c95498a3225495/page.htm
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zhejiang University: Deadline for certain majors in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f9d454cd61855123@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EU] ELTE (Eötvös Loránd University): Most self-funded BA progra
+ mmes (last call)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHungary · ELTE (
+ Eötvös Loránd University)\nApplies to: Self-funded international applic
+ ants\nE.g. International Relations BA last call 5-31 May 2027. Check each 
+ programme on apply.elte.hu.\nChecked on the university's site: 06 Dec 2026
+ \n\nhttps://www.elte.hu/en/international-relations-ba\n\nSource: Universit
+ y deadlines sheet
+URL:https://www.elte.hu/en/international-relations-ba
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ELTE (Eötvös Loránd University): Most self-funded BA program
+ mes (last call) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad8d26f7c861cba4@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EU] France (DAP): confirm your choice
+DESCRIPTION:Date: Official (published for this cycle).\n\nCampus France DAP
+ : confirm by 31 May 2027.\n\nhttps://www.campusfrance.org/en/application-h
+ igher-education-france\n\nSource: Calendar extras sheet
+URL:https://www.campusfrance.org/en/application-higher-education-france
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:France (DAP): confirm your choice in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:65a76f65d1c47cfe@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EU] Trinity College Dublin: Most courses (non-EU applicants)
+DESCRIPTION:Date: Official (published for this cycle).\n\nIreland · Trinit
+ y College Dublin\nApplies to: Non-EU applicants\nCourse pages list 31 May 
+ 2027\; places may fill earlier.\nChecked on the university's site: 06 Dec 
+ 2026\n\nhttps://www.tcd.ie/courses/undergraduate/courses/chemical-sciences
+ /\n\nSource: University deadlines sheet
+URL:https://www.tcd.ie/courses/undergraduate/courses/chemical-sciences/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trinity College Dublin: Most courses (non-EU applicants) in 7 d
+ ays
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4de0545112d9fc5c@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[EU] University of Vienna: winter 2027/28 window opens (non-EU)
+DESCRIPTION:Date: Official (published for this cycle).\n\nNon-EU\, no entra
+ nce exam: winter 2027/28 window 31 May - 28 Jun 2027.\n\nhttps://studieren
+ .univie.ac.at/en/\n\nSource: Calendar extras sheet
+URL:https://studieren.univie.ac.at/en/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:734bf1529bb67208@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:[EU] Politecnico di Milano: Engineering: last day to record a TOLC-
+ I score for 2027/28
+DESCRIPTION:Date: Official (published for this cycle).\n\nItaly · Politecn
+ ico di Milano\nApplies to: Final-year / graduated applicants\nTOLC-I taken
+  1 Sep 2026 - 3 Jun 2027 must be recorded by 3 Jun 2027\, 11:59. Non-EU re
+ siding abroad need a study visa\; diploma due 9 Sep\, Declaration of Value
+  / CIMEA 31 Oct 2027.\nChecked on the university's site: 06 Dec 2026\n\nht
+ tps://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laur
+ ea-programmes/engineering/tolc-i\n\nSource: University deadlines sheet
+URL:https://www.polimi.it/en/prospective-students/how-to-apply/admission-to
+ -laurea-programmes/engineering/tolc-i
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Politecnico di Milano: Engineering: last day to record a TOLC-I
+  score for 2027/28 in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5489a89a58b2afe@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:[EU] Austria: University of Vienna – application deadline
+DESCRIPTION:Date: Official (published for this cycle).\n\nDeadline details:
+  Non-EU\, no entrance exam: summer 2027 term 16 Nov 2026–7 Jan 2027\; wi
+ nter 2027/28 31 May–28 Jun 2027. Programmes with entrance exams differ.\
+ nApplications open: Winter intake: 31 May 2027\nRoute / portal: University
+  of Vienna\nNotes: Often earlier for non-EU at other universities.\nClasse
+ s begin: Oct 2027\n\nhttps://studieren.univie.ac.at/en/\n\nSource: Applica
+ tion timeline workbook (updated 25 Nov 2026)
+URL:https://studieren.univie.ac.at/en/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Austria: University of Vienna – application deadline in 7 day
+ s
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:99216819d3cef960@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[EA] HKUST: Application system closes (international qualifications
+ )
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · HKUS
+ T\nApplies to: International qualifications\nPriority round closed 25 Nov 
+ 2026\; rolling round from 26 Nov. Places may fill earlier.\nChecked on the
+  university's site: 06 Dec 2026\n\nhttps://join.hkust.edu.hk/admissions/in
+ ternational-qualifications\n\nSource: University deadlines sheet
+URL:https://join.hkust.edu.hk/admissions/international-qualifications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HKUST: Application system closes (international qualifications)
+  in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:12758a6854755701@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[EA] Lingnan University: Final round deadline (non-local)
+DESCRIPTION:Date: Official (published for this cycle).\n\nHong Kong · Ling
+ nan University\nApplies to: Overseas applicants with international qualifi
+ cations\nFinal round for non-local applicants.\nChecked on the university'
+ s site: 06 Dec 2026\n\nhttps://www.ln.edu.hk/admissions/ug/apply-now/overs
+ eas-and-mainland-applicants-holding-international-qualifications\n\nSource
+ : University deadlines sheet
+URL:https://www.ln.edu.hk/admissions/ug/apply-now/overseas-and-mainland-app
+ licants-holding-international-qualifications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lingnan University: Final round deadline (non-local) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f25c4dfac22e5cc@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[EU] Politecnico di Torino: Non-EU visa applicants: pre-enrolment (
+ expected) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nItaly · Politecnico di Torino\nApplies to:
+  Non-EU applicants residing abroad\n2027/28 call not yet published. Last c
+ ycle: last TIL session for non-EU visa applicants 22 May 2026\; pre-enrolm
+ ent by 30 Jun 2026\; ranking 7 Jul.\nChecked on the university's site: 06 
+ Dec 2026\n\nhttps://www.polito.it/en/education/applying-studying-graduatin
+ g/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-
+ non-italian-qualification\n\nSource: University deadlines sheet
+URL:https://www.polito.it/en/education/applying-studying-graduating/admissi
+ ons-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-itali
+ an-qualification
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Politecnico di Torino: Non-EU visa applicants: pre-enrolment (e
+ xpected) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d79bc00b012d2fd0@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[UK] UCAS: last date before Clearing
+DESCRIPTION:Date: Official (published for this cycle).\n\nLast date to appl
+ y through UCAS before Clearing.\n\nhttps://www.ucas.com\n\nSource: Calenda
+ r extras sheet
+URL:https://www.ucas.com
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UCAS: last date before Clearing in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f11be99eaebb029e@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:[EU] University College Dublin: Final deadline (non-EU undergraduat
+ e) (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nIreland · University College Dublin\nApplies to: Non
+ -EU applicants (apply direct\, not via CAO)\nUCD Global gives 1 Jul\; the 
+ 2027 prospectus gives 15 Jul. Priority deadline was 1 Dec 2026\; some cour
+ ses fill earlier.\nChecked on the university's site: 06 Dec 2026\n\nhttps:
+ //www.ucd.ie/global/study-at-ucd/unitedstatesofamerica/undergraduate/infor
+ mationforapplicants/\n\nSource: University deadlines sheet
+URL:https://www.ucd.ie/global/study-at-ucd/unitedstatesofamerica/undergradu
+ ate/informationforapplicants/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University College Dublin: Final deadline (non-EU undergraduate
+ ) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:80c70974af959c80@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:[EU] Spain: public universities\, international deadline (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nIn 2026 the international deadline was 7 Ju
+ l\; the 2027 calendar is not yet published.\n\nhttps://unedasiss.uned.es\n
+ \nSource: Calendar extras sheet
+URL:https://unedasiss.uned.es
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spain: public universities\, international deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bf5c24bf155f43d8@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:[EU] University of Warsaw: Registration for first-cycle programmes 
+ (IRK) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nPoland · University of Warsaw\nApplies to:
+  All applicants\nLast cycle: 9 Jun - 9 Jul 2026. Non-EU certificates may n
+ eed extra recognition (NAWA / Education Superintendent). English programme
+ s need B2.\nChecked on the university's site: 06 Dec 2026\n\nhttps://en.uw
+ .edu.pl/study-with-us-apply-to-uw/\n\nSource: University deadlines sheet
+URL:https://en.uw.edu.pl/study-with-us-apply-to-uw/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Warsaw: Registration for first-cycle programmes (
+ IRK) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8ca0f2a77249b8f3@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:[EU] Germany: German universities – application deadline (verify)
+DESCRIPTION:Date: Verify (secondary source or typical window). Confirm befo
+ re relying on it.\n\nDeadline details: 15 Jul is a frequently used winter-
+ semester deadline but NOT universal\; some programmes close much earlier. 
+ Document verification takes weeks.\nApplications open: Dec 2026 – Mar 20
+ 27\nRoute / portal: uni-assist / direct\nNotes: Check Tawjihi recognition:
+  direct admission vs Studienkolleg/additional exams.\nFunding: DAAD and ot
+ hers tracked separately\nClasses begin: Sep/Oct 2027\n\nhttps://www.uni-as
+ sist.de/en/\n\nSource: Application timeline workbook (updated 25 Nov 2026)
+URL:https://www.uni-assist.de/en/
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Germany: German universities – application deadline in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1eca8a75912e9c1b@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:[EU] RWTH Aachen: Restricted-admission (NC) bachelor's (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nGermany · RWTH Aachen\nApplies to: Interna
+ tional applicants\nLast cycle: portal opened 4 May\, NC deadline 15 Jul\; 
+ open-admission programmes to 20 Oct. Non-EU need grade 2.5 or a TestAS. Mo
+ st bachelor's are German-taught.\nChecked on the university's site: 06 Dec
+  2026\n\nhttps://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/bewer
+ bung-um-einen-studienplatz/bewerbung-bachelor/~bqrn/internationale-studier
+ ende/?lidx=1\n\nSource: University deadlines sheet
+URL:https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/bewerbung-u
+ m-einen-studienplatz/bewerbung-bachelor/~bqrn/internationale-studierende/?
+ lidx=1
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RWTH Aachen: Restricted-admission (NC) bachelor's in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e074ab19a3a6b544@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:[EU] Rhine-Waal University of Applied Sciences: English-taught bach
+ elor's (via uni-assist) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nGermany · Rhine-Waal University of Applied
+  Sciences\nApplies to: Applicants with a non-German school certificate\nSt
+ anding window May - 15 Jul (2026/27 closed 15 Jul 2026)\; 2027/28 not yet 
+ published.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.h
+ ochschule-rhein-waal.de/en/academics/prospective-students/current-applicat
+ ion-period/bachelors-programmes\n\nSource: University deadlines sheet
+URL:https://www.hochschule-rhein-waal.de/en/academics/prospective-students/
+ current-application-period/bachelors-programmes
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rhine-Waal University of Applied Sciences: English-taught bache
+ lor's (via uni-assist) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:48bb1c1cd1b99d8e@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:[EU] TU Wien: Non-EU application complete (window 16 Jan - 15 Jul 2
+ 027)
+DESCRIPTION:Date: Official (published for this cycle).\n\nAustria · TU Wie
+ n\nApplies to: Non-EU/EEA applicants\nProcessing takes 10-12 weeks. Comput
+ er Science\, Architecture and Spatial Planning have entrance exams with se
+ parate dates. Mostly German-taught.\nChecked on the university's site: 06 
+ Dec 2026\n\nhttps://www.tuwien.at/en/studies/admission/academic-calendar\n
+ \nSource: University deadlines sheet
+URL:https://www.tuwien.at/en/studies/admission/academic-calendar
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TU Wien: Non-EU application complete (window 16 Jan - 15 Jul 20
+ 27) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f8af9b73d49006e@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:[EU] Technical University of Munich (TUM): Winter semester applicat
+ ion (and uni-assist VPD) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nGermany · Technical University of Munich (
+ TUM)\nApplies to: International applicants\nUsual window 15 May - 15 Jul\;
+  2027/28 not yet confirmed. Most TUM bachelor's are German-taught. Non-EU 
+ tuition EUR 2\,300-3\,400 per semester from WS 2027/28.\nChecked on the un
+ iversity's site: 06 Dec 2026\n\nhttps://www.tum.de/en/studies/application/
+ application-info-portal/dates-periods-and-deadlines\n\nSource: University 
+ deadlines sheet
+URL:https://www.tum.de/en/studies/application/application-info-portal/dates
+ -periods-and-deadlines
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Technical University of Munich (TUM): Winter semester applicati
+ on (and uni-assist VPD) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b01800b04d8e4fba@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:[EU] University of Milan (Statale): Universitaly pre-application fo
+ r non-EU applicants (expected) (expected)
+DESCRIPTION:Date: Expected (based on last cycle or a standing calendar). Co
+ nfirm on the official site.\n\nItaly · University of Milan (Statale)\nApp
+ lies to: Non-EU applicants residing abroad\n2027/28 calls are published Ma
+ rch-July. Last cycle's Universitaly pre-application deadline was 31 Jul 20
+ 26.\nChecked on the university's site: 06 Dec 2026\n\nhttps://www.unimi.it
+ /en/international/coming-abroad/enrol-programme/international-enrolment-de
+ gree-programmes\n\nSource: University deadlines sheet
+URL:https://www.unimi.it/en/international/coming-abroad/enrol-programme/int
+ ernational-enrolment-degree-programmes
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Milan (Statale): Universitaly pre-application for
+  non-EU applicants (expected) in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b38b8190bd6f68a0@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:[EA] Hong Kong: HKU – International/Non-JUPAS – application dea
+ dline
+DESCRIPTION:Date: Official (published for this cycle).\nRelated in the scho
+ larship map: EA-022 HKU Entrance Scholarships (non-local).\n\nDeadline det
+ ails: Final date 25 Aug 2027 (noon HKT)\, rolling evaluation. Last cycle's
+  first round closed 26 Nov 2025\, so a first round around late Nov 2026 is
+  likely – CHECK NOW if applying for early offers/scholarships.\nApplicat
+ ions open: Opened 23 Sep 2026\nRoute / portal: HKU online application\nNot
+ es: Non-local = needs a student visa. One application route only.\nFunding
+ : Entrance scholarships\nClasses begin: Early Sep 2027\n\nhttps://admissio
+ ns.hku.hk/apply/international-qualifications\n\nSource: Application timeli
+ ne workbook (updated 25 Nov 2026)
+URL:https://admissions.hku.hk/apply/international-qualifications
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hong Kong: HKU – International/Non-JUPAS – application dead
+ line in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b75b9f0244d05f51@horizons-scholarship-map
+DTSTAMP:20261206T121140Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:[EU] Universitaly (all Italian universities): Last day to apply for
+  a study visa for 2027/28
+DESCRIPTION:Date: Official (published for this cycle).\n\nItaly · Universi
+ taly (all Italian universities)\nApplies to: Non-EU students needing a vis
+ a\nNational deadline\; university and consulate dates come earlier. Pre-en
+ rolment on Universitaly is needed for the visa.\nChecked on the university
+ 's site: 06 Dec 2026\n\nhttps://www.universitaly.it/en/studenti-stranieri\
+ n\nSource: University deadlines sheet
+URL:https://www.universitaly.it/en/studenti-stranieri
+CATEGORIES:Applications
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Universitaly (all Italian universities): Last day to apply for 
+ a study visa for 2027/28 in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
